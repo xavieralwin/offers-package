@@ -1033,7 +1033,6 @@
     // Strip leading clause/list labels without mistaking decimal values such as 20.88% for numbering.
     text = text.replace(/^\d{1,2}[.)](?=\s|[^\d.])\s*/, '').trim();
     text = text.replace(/^[ivxlcdm]{1,6}\.(?=\s|[^\d.])\s*/i, '').trim();
-    text = text.replace(/^\([a-z]\)\s+/i, '').trim();
     text = text.replace(/^[a-z][.)]\s+(?=[A-Z(“"'])/i, '').trim();
     text = text.replace(/^o\s+(?=[A-Z(“"'])/, '').trim();
     return text;
