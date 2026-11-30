@@ -19269,5 +19269,140 @@ window.HK_OFFERS_EN =
         "43. Eligible Cardholders are not required to redeem any offer in advance or to show any offers when enjoying the Instant Discount Reward, the Instant Discounts will be deducted automatically under applicable circumstances and will be shown as used on the payment completion page of WeChat Pay HK. Citibank and WeChat Pay Hong Kong shall bear no liability if any Eligible Cardholders cannot enjoy any Instant Discount under the Instant Discount Reward due to any circumstances."
       ],
       "anchorId": "hk-img-827839"
+    },
+    {
+        "offerNumber": 432,
+        "merchantId": "387264",
+        "merchantName": "iHerb",
+        "validity": "27-Nov-26 To 31-Dec-26",
+        "validFrom": "2026-11-27",
+        "validTo": "2026-12-31",
+        "offerType": "Shopping",
+        "offerSubType": "Health and Beauty",
+        "offerTagName": "NULL",
+        "offerName": "Up to 30% off",
+        "location": "Hong Kong",
+        "name": "Chloe Cheng / hc21718",
+        "offerImage": "offer_merc_image_387264.jpg",
+        "offerDescriptions": [
+            "Use Citi Credit Card, Debit Card or Commercial Card to enjoy the following offers by entering the designated promo code at checkout page at iHerb official website or its mobile app:",
+            "(1) Enter \"IHERBCITI26\" to enjoy a 15% off upon spending HK$300 or USD40 / a 25% off upon spending HK$500 or USD60",
+            "(2) Enter \"CITI30\" to enjoy a 30% off upon any spending for first-time registered iHerb members"
+        ],
+        "offerDescriptionBlocks": [
+            {
+                "type": "paragraph",
+                "text": "Use Citi Credit Card, Debit Card or Commercial Card to enjoy the following offers by entering the designated promo code at checkout page at iHerb official website or its mobile app:"
+            },
+            {
+                "type": "bullets",
+                "items": [
+                    "(1) Enter \"IHERBCITI26\" to enjoy a 15% off upon spending HK$300 or USD40 / a 25% off upon spending HK$500 or USD60",
+                    "(2) Enter \"CITI30\" to enjoy a 30% off upon any spending for first-time registered iHerb members"
+                ]
+            }
+        ],
+        "offerTermsAndConditions": [
+            "Terms and Conditions:",
+            "1. Unless otherwise specified, the Offers (as defined in Clause 13 and 14) promotion period is valid from now to December 31, 2026 (both days inclusive) (“Promotion Period”).",
+            "2. Unless otherwise specified, the Offer applies to Cardholders of Citi Credit Cards, Debit Cards and Commercial cards issued by Citibank (Hong Kong) Limited (“Citibank”)(“Eligible Cards”) (“Cardholders”). IHerb, LLC (“Merchant”) may reject an Eligible Card if their payment system cannot handle some of the Eligible Card type, please contact the Merchant for details.",
+            "3. Cardholders are required to settle payment in full of Eligible Cards during the Promotion Period to enjoy the Offer. For the avoidance of doubt, the Offers are not applicable to the following types of transactions: any transactions that are subject to cancellation, charge-back, return of goods and/or refund; any autopay, unposted transactions or any other payment transactions as specified by Citibank from time to time; reloads of e-Wallet or Octopus Automatic Add-Value Service; or any other type of transaction as determined by Citibank from time to time.",
+            "4. Cardholders are required to state their intention to enjoy the Offer before ordering and settle the whole payment by Eligible Cards to enjoy the Offer.",
+            "5. Unless otherwise specified, the Offer cannot be used in conjunction with other special promotions, discounts, or promotional coupons, nor be transferred or exchanged for cash or other offers.",
+            "6. Availability of the Offer is subject to offer or service availability, account status checking and final acceptance by Citibank and the Merchant’s absolute discretion. Photos, product specifications and prices are for reference only.",
+            "7. Citibank shall not be responsible for any matters in relation to the related products or services provided by the Merchant. The Merchant is solely responsible for all obligations and liabilities relating to such products or services and all auxiliary services.",
+            "8. Citibank and the Merchant reserve the right to amend the terms and conditions without prior notice.",
+            "9. All matters and disputes are subject to the final decision of Citibank and the Merchant.",
+            "10. In the event of any discrepancy between the English and Chinese versions of these terms and conditions, the English version shall prevail.",
+            "11. Other terms and conditions apply, please inquire about the details with the Merchant.",
+            "12. The promotions, products and services mentioned in the referenced document are not offered to individuals residing in the European Union, European Economic Area, Switzerland, Guernsey and Jersey, Monaco, San Marino, Vatican, The Isle of Man, the UK, Brazil, New Zealand, Jamaica, Ecuador or Sri Lanka. The referenced document is not, and should not be construed as, an offer, invitation or solicitation to buy or sell any of the promotions, products and services mentioned therein to such individuals.",
+            "“Citi Credit, Debit and Commercial Cards: Up to 30% off discount upon any spending at iHerb\" Terms and Conditions:",
+            "13. During the Promotion Period, Cardholders of Eligible Cards are entitled to a 15% off upon a minimum spending of HK$300 or USD40 or a 25% off upon a minimum spending of HK$500 or USD60 when settling the payment in full of Eligible Cards and must successfully enter the designated promotion code “IHERBCITI26” (“Promo Code”) at the checkout page. (“Offer 1”).",
+            "14. During the Promotion Period, Cardholders of Eligible Cards who are also first-time registered iHerb members are entitled to a 30% off upon any spending when settling the payment in full of Eligible Cards and must successfully enter the designated promotion code “CITI30” (“Promo Code”) at the checkout page. (“Offer 2”).",
+            "15. During the Promotion Period, each cardholder can enjoy Offer 1 a maximum of two (2) times, subject to a total maximum discount cap of USD 300 per cardholder across the entire Promotion Period.",
+            "16. Offer 1 and Offer 2 are only applicable to iHerb official website and iHerb mobile app (“iHerb’s participating channels”).",
+            "17. Offer 1 and Offer 2 are valid in Hong Kong only.",
+            "18. Unless otherwise specified, the Offer cannot be used in conjunction with other promotion offer offered by iHerb.",
+            "19. Offer 1 and Offer 2 are subject to relevant terms and conditions; the Merchant reserves the right to change the duration, terms and conditions without prior notice."
+        ],
+        "anchorId": "hk-img-387264"
+    },
+    {
+        "offerNumber": 433,
+        "merchantId": "298036",
+        "merchantName": "Evangel Hospital",
+        "validity": "30-Nov-26 To 31-Dec-26",
+        "validFrom": "2026-11-30",
+        "validTo": "2026-12-31",
+        "offerType": "Lifestyle",
+        "offerSubType": "Healthcare",
+        "offerTagName": "NULL",
+        "offerName": "Up to 60%",
+        "location": "Hong Kong",
+        "name": "Chloe Cheng / hc21718",
+        "offerImage": "offer_merc_image_298036.jpg",
+        "offerDescriptions": [
+            "During the Promotion Period, Cardholders of Citi Credit Card, Debit Card and Commercial Card can enjoy up to 60% off on designated Medical Checkup at Evangel Hospital, details as below:",
+            "Comprehensive Medical Checkup（CB1）– HK$2,580 (Original Price: HK$6,045)",
+            "Superior Medical Checkup（CB2）– HK$4,450 (Original Price: HK$9,295)",
+            "Supreme Medical Checkup（CB3）– HK$6,890 (Original Price: HK$11,990)",
+            "Weight Management Program（CB4）– HK$5,900 (Original Price: HK$9,780)",
+            "Integrated Medical Checkup (CG1) – HK$3,550 (Original Price: HK$8,955) *Only applicable to Citigold & Citi Private Client",
+            "Premier Medical Checkup (CG2) – HK$10,610 (Original Price: HK$19,700) *Only applicable to Citigold & Citi Private Client",
+            "Platinum Medical Checkup (CG3) – HK$21,450 (Original Price: HK$35,870) *Only applicable to Citigold & Citi Private Client"
+        ],
+        "offerDescriptionBlocks": [
+            {
+                "type": "paragraph",
+                "text": "During the Promotion Period, Cardholders of Citi Credit Card, Debit Card and Commercial Card can enjoy up to 60% off on designated Medical Checkup at Evangel Hospital, details as below:"
+            },
+            {
+                "type": "bullets",
+                "items": [
+                    "Comprehensive Medical Checkup（CB1）– HK$2,580 (Original Price: HK$6,045)",
+                    "Superior Medical Checkup（CB2）– HK$4,450 (Original Price: HK$9,295)",
+                    "Supreme Medical Checkup（CB3）– HK$6,890 (Original Price: HK$11,990)",
+                    "Weight Management Program（CB4）– HK$5,900 (Original Price: HK$9,780)",
+                    "Integrated Medical Checkup (CG1) – HK$3,550 (Original Price: HK$8,955) *Only applicable to Citigold & Citi Private Client",
+                    "Premier Medical Checkup (CG2) – HK$10,610 (Original Price: HK$19,700) *Only applicable to Citigold & Citi Private Client",
+                    "Platinum Medical Checkup (CG3) – HK$21,450 (Original Price: HK$35,870) *Only applicable to Citigold & Citi Private Client"
+                ]
+            }
+        ],
+        "offerTermsAndConditions": [
+            "General Terms & Conditions:",
+            "1. Unless otherwise specified, the offers (as defined in Clause 18) apply to Cardholders of Citi Credit Cards, Debit Cards and Commercial cards issued by Citibank (Hong Kong) Limited (“Citibank”) (“Eligible Cards”) (“Cardholders”). Evangel Hospital (“Merchant”) may reject an Eligible Card if their payment system cannot handle some of the Eligible Card type, please contact the Merchant for details.",
+            "2. Unless otherwise specified, the Offer’s promotion period of offers is valid from now to December 31, 2026 (both days inclusive) (“Promotion Period”).",
+            "3. Cardholders are required to settle payment in full of Eligible Cards during the Promotion Period to enjoy the Offer. For the avoidance of doubt, the Offers are not applicable to the following types of transactions: any transactions that are subject to cancellation, charge-back, return of goods and/or refund; any autopay, unposted transactions or any other payment transactions as specified by Citibank from time to time; reloads of e-Wallet or Octopus Automatic Add-Value Service; or any other type of transaction as determined by Citibank from time to time.",
+            "4. Unless otherwise specified, Cardholders are required to input designated promo code prior to payment (if applicable) and settle the whole payment by respective Eligible Cards in order to enjoy the offer(s) from the respective merchant. Citibank is not liable for and will not indemnify for the failure of using the promo code as it has expired; is invalid or cancelled; its quota has been used up; fails to be used; or fails to be used due to technical factors; and any other possible reasons.",
+            "5. Unless otherwise specified, the offer(s) cannot be used in conjunction with other special promotions, discounts, or promotional coupons, nor be transferred or exchanged for cash or other offers.",
+            "6. Cardholders are required to state their intention to enjoy the Offer before ordering and settle the whole payment by Eligible Cards to enjoy the Offer.",
+            "7. Unless otherwise specified, the Offer cannot be used in conjunction with other special promotions, discounts, or promotional coupons, nor be transferred or exchanged for cash or other offers.",
+            "8. Availability of the Offer is subject to offer or service availability, account status checking and final acceptance by Citibank and the Merchant’s absolute discretion. Photos, product specifications and prices are for reference only.",
+            "9. Citibank shall not be responsible for any matters in relation to the related products or services provided by the Merchant. The Merchant is solely responsible for all obligations and liabilities relating to such products or services and all auxiliary services.",
+            "10. Citibank and the respective Merchant reserve the right to suspend, amend and/or terminate the offer(s) and change these Terms and Conditions from time to time without prior notice. Citibank and the respective merchant accept no liability for such suspension, amendment and/or termination.",
+            "11. All matters and disputes are subject to the final decision of Citibank and the Merchant.",
+            "12. In the event of any discrepancy between the English and Chinese versions of these terms and conditions, the English version shall prevail. If there is any discrepancy between the promotional materials and these Terms and Conditions, these Terms and Conditions shall apply and prevail.",
+            "13. Other terms and conditions apply, please inquire about the details with the Merchant.",
+            "14. (a) The referenced document/these materials provide information about, and access to accounts and financial services provided by Citibank (Hong Kong) Limited and/or Citibank, N.A. Hong Kong Branch in Hong Kong. It does not, and should not be construed as, an offer, invitation or solicitation of services to individuals residing outside of Hong Kong. This reference document/these materials are not intended for distribution to, or use by, any person in any country where such distribution or use would be contrary to local law or regulation, and none of the services or investments or offers referred to in this referenced document/these materials are available to persons resident in any country where the provision of such services or investments or offers would be contrary to local law or regulation.",
+            "(b) Without prejudice to the generality of sub-clause (a), the Promotion/Offer is not applicable to:",
+            "(i) Individuals resident in the European Union, European Economic Area, Switzerland, Guernsey, Jersey, Monaco, San Marino, Vatican, The Isle of Man, United Kingdom, Brazil, New Zealand, Jamaica, Ecuador, Sri Lanka, Peru, Turkey, and United Arab Emirates;",
+            "(ii) Individuals with permanent residency in the European Union, European Economic Area, Switzerland, Guernsey, Jersey, Monaco, San Marino, Vatican, The Isle of Man, and United Kingdom.",
+            "15. In case of any fraud/abuse/reversal or cancellation of transactions in respect of which any offer was awarded, Citibank reserves the right to cancel or reverse the offer/award without prior notice.",
+            "16. No person other than Citibank and eligible Cardholders will have any right under the Contracts (Rights of Third Parties) Ordinance to enforce or enjoy the benefit of these terms and conditions.",
+            "17. These terms and conditions are governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region.",
+            "“Citi Credit, Debit and Commercial Cards: Enjoy up to 60% off on designated Medical Checkup at Evangel Hospital” Terms and Conditions:",
+            "18. During the Promotion Period, Cardholders of Eligible Cards can enjoy up to 60% off on designated Medical Checkup at Evangel Hospital (“Offers”), details as below: Comprehensive Medical Checkup（CB1）– HK$2,580 (Original Price: HK$6,045); Superior Medical Checkup（CB2）– HK$4,450 (Original Price: HK$9,295); Supreme Medical Checkup（CB3）– HK$6,890 (Original Price: HK$11,990); Weight Management Program（CB4）– HK$5,900 (Original Price: HK$9,780); Integrated Medical Checkup (CG1) – HK$3,550 (Original Price: HK$8,955) *Only applicable to Citigold & Citi Private Client; Premier Medical Checkup (CG2) – HK$10,610 (Original Price: HK$19,700) *Only applicable to Citigold & Citi Private Client; Platinum Medical Checkup (CG3) – HK$21,450 (Original Price: HK$35,870) *Only applicable to Citigold & Citi Private Client.",
+            "19. The Offers are available from 9am to 5pm (Mon to Fri) & 9am to 1pm (Sat).",
+            "20. Cardholders must make appointment in advance (2711 5222) and stated the selected checkup to the Merchant’s staff.",
+            "21. Cardholders are required to settle payment with the Eligible Cards issued by Citi-HK.",
+            "22. The Offers are applicable to regular priced services or designated products and/or services only and cannot be used in conjunction with other offers and discounts (unless otherwise specified). Please check with the Merchant for details.",
+            "23. Offers cannot be exchanged for cash, other products and services or discounts and are not transferable.",
+            "24. Cardholders may be asked to verify the identity by presenting the Eligible Card’s proof of eligibility (as acceptable by the Merchant) before they are able to enjoy the Offer. Please check details with the Merchant.",
+            "25. Prices and product/service/offer descriptions are provided by the Merchant and are for reference only.",
+            "26. The Merchant reserves the right to amend any discounts without prior notice.",
+            "27. In case of any dispute, the decision of Citi-HK and Merchant shall be final."
+        ],
+        "anchorId": "hk-img-298036"
     }
 ];
