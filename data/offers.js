@@ -21445,5 +21445,43 @@ window.OFFERS_DATA =
             "\"Citibank\" refers to Citibank Singapore Limited and \" COURTS \" refers to COURTS (Singapore) Pte Ltd."
         ],
         "anchorId": "sg-img-258891"
+    },
+    {
+        "offerNumber": 549,
+        "merchantId": "417448",
+        "merchantName": "HP",
+        "validity": "27-Nov-26 To 31-Dec-27",
+        "validFrom": "2026-11-27",
+        "validTo": "2027-12-31",
+        "offerType": "Shopping",
+        "offerSubType": "Electronics",
+        "offerTagName": "NULL",
+        "offerName": "S$100 off laptops min spend S$1500",
+        "location": "Singapore",
+        "name": "Joseph Lim",
+        "offerImage": "offer_merc_image_417448.jpg",
+        "offerDescriptions": [
+            "5% of min spend S$200",
+            "S$100 off laptops min spend S$1500.",
+            "Promo code: CITI + First 6 Digits of Citi Card"
+        ],
+        "offerTermsAndConditions": [
+            "Promotion period is valid from 27 Nov 2026 to 31 Dec 2027 (Both days inclusive), while stock last.",
+            "Payment must be charged using Citi Credit/Debit Card with Promo code: CITI + First 6 Digits of Citi Card at checkout.",
+            "Promotion not eligible for Purchasing Card / Citi Travel Lodge Card / Citi Travel Account.",
+            "Promotion is valid for online purchases at https://www.hp.com/sg-en/shop/.",
+            "Promotion is applicable to full payment transactions only and not valid for Instalment Payments.",
+            "Promotion is limited to 1 redemption per transaction.",
+            "HP reserves the right to cancel suspicious orders without prior notice.",
+            "Other HP terms and conditions apply.",
+            "General terms and conditions apply. Visit https://www.hp.com/sg-en/shop/ for more information.",
+            "This Promotion is not stackable with other promos/offers.",
+            "This Promotion is not refundable or exchangeable for cash or other reward items from Citibank.",
+            "Citibank's decision on all matters relating to the Promotion will be determined in its reasonable discretion and is final and binding on all participants.",
+            "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties. Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the products and/or services shall be resolved directly with HP.",
+            "Citibank and HP reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time.",
+            "\"Citibank\" refers to Citibank Singapore Limited and “HP” refers to HP Inc."
+        ],
+        "anchorId": "sg-img-417448"
     }
 ]
