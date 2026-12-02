@@ -21483,5 +21483,42 @@ window.OFFERS_DATA =
             "\"Citibank\" refers to Citibank Singapore Limited and “HP” refers to HP Inc."
         ],
         "anchorId": "sg-img-417448"
+    },
+    {
+        "offerNumber": 550,
+        "merchantId": "233726",
+        "merchantName": "COURTS",
+        "validity": "01-Dec-26 To 31-Dec-26",
+        "validFrom": "2026-12-01",
+        "validTo": "2026-12-31",
+        "offerType": "Shopping",
+        "offerSubType": "Electronics",
+        "offerTagName": "NULL",
+        "offerName": "S$50 OFF purchase ACER Predator Atlas 8 Gaming Handheld.",
+        "location": "Singapore",
+        "name": "Joseph Lim",
+        "offerImage": "offer_merc_image_233726.jpg",
+        "offerDescriptions": [
+            "Enjoy Additional S$50 OFF with purchase of ACER Predator Atlas 8 Gaming Handheld."
+        ],
+        "offerTermsAndConditions": [
+            "Promotion period is from 1 Dec2026 to 31 Dec 2026 (both days inclusive), while stocks last.",
+            "Payment must be charged to a Citi Card.",
+            "Promotion is exclusive to Citibank Cardmembers.",
+            "Promotion not eligible for Purchasing Card / Citi Travel Lodge Card / Citi Travel Account.",
+            "Promotion is not valid for online purchases.",
+            "Promotion is only valid for in-store purchases.",
+            "Promotion not eligible for use with e-wallets.",
+            "Promotion is valid at all COURTS.",
+            "Promotion is applicable to full payment transactions only and not valid for Instalment Payments.",
+            "Promotion cannot be stacked or combined with other ongoing promotions unless otherwise stated.",
+            "Limited to 1 redemption per Transaction only.",
+            "Citibank COURTS’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+            "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the products and/or services shall be resolved directly with COURTS.",
+            "COURTS T&Cs apply.",
+            "Citibank and COURTS reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time.",
+            "\"Citibank\" refers to Citibank Singapore Limited and \"COURTS \" refers to COURTS (Singapore) Pte Ltd."
+        ],
+        "anchorId": "sg-img-233726"
     }
 ]
