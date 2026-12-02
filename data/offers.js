@@ -21592,5 +21592,74 @@ window.OFFERS_DATA =
             "\"Citibank\" refers to Citibank Singapore Limited and “https://sg.store.asus.com/citi-bank” refers to ASUS Global Pte Ltd."
         ],
         "anchorId": "sg-img-813292"
+    },
+    {
+        "offerNumber": 553,
+        "merchantId": "673401",
+        "merchantName": "Dian Xiao Er",
+        "validity": "13-Jan-27 To 20-Feb-27",
+        "validFrom": "2027-01-13",
+        "validTo": "2027-02-20",
+        "offerType": "Dining",
+        "offerSubType": "Chinese",
+        "offerTagName": "NULL",
+        "offerName": "S$5 return cash voucher with the purchase of Prosperity Yusheng (L), subject to limited redemptions.",
+        "location": "Singapore",
+        "name": "Vincent Lim",
+        "offerImage": "offer_merc_image_673401.jpg",
+        "offerDescriptions": [
+            "S$5 return cash voucher with the purchase of Prosperity Smoked Salmon Yusheng (L), subject to limited redemptions.",
+            "Terms & Condition Apply"
+        ],
+        "offerTermsAndConditions": [
+            "Promotion period is from 13 Jan 2027 to 20 Feb 2027 (both dates inclusive).",
+            "Payment must be made with a Citi Credit Card or Citibank Debit Card to enjoy the promotion.",
+            "Receive one (1) S$5 Return Cash Voucher with every purchase of Prosperity Smoked Salmon Yusheng (L).",
+            "Limited to one redemption per bill. Splitting of bills is not allowed.",
+            "Limited redemptions, while stocks last.",
+            "Promotion is not valid with other on-going promotions, discounts, vouchers, rebates, membership privileges, set menus, unless otherwise stated.",
+            "Citibank's and Dian Xiao Er’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+            "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with Dian Xiao Er.",
+            "Citibank and Dian Xiao Er reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion.",
+            "\"Citibank\" refers to Citibank Singapore Limited and \"Dian Xiao Er\" refers to Dian Xiao Er Group Pte Ltd."
+        ],
+        "anchorId": "sg-img-673401"
+    },
+    {
+        "offerNumber": 554,
+        "merchantId": "284683",
+        "merchantName": "Caltex CNY",
+        "validity": "15-Dec-26 To 28-Feb-27",
+        "validFrom": "2026-12-15",
+        "validTo": "2027-02-28",
+        "offerType": "Fuels",
+        "offerSubType": "Fuels",
+        "offerTagName": "NULL",
+        "offerName": "Enjoy up to S$7 abalone brands with a min. gross fuel purchase of S$60",
+        "location": "Singapore",
+        "name": "Dylan Xie",
+        "offerImage": "offer_merc_image_284683.jpg",
+        "offerDescriptions": [
+            "S$7 off New Moon, Skylight or Eu Yan Sang brand products with min. S$60 gross fuel spend",
+            "S$4 off On Kee or Fortune brand products with min. S$60 gross fuel spend"
+        ],
+        "offerTermsAndConditions": [
+            "Promotion is valid from 15 December 2026 – 28 February 2027, both dates inclusive.",
+            "Payment must be charged to a Citi Credit Card or Citibank Debit Card.",
+            "The gross fuel purchase amount shall be based on the prevailing fuel pump prices at each participating Caltex service station.",
+            "Enjoy S$7 off New Moon, Skylight or Eu Yan Sang brand products with min. S$60 gross fuel spend with Citi Credit Card or Citibank Debit Card.",
+            "Enjoy S$4 off On Kee or Fortune brand products with min. S$60 gross fuel spend with Citi Credit Card or Citibank Debit Card.",
+            "Promotion is available at all participating Caltex service stations in Singapore and is subject to change from time to time at Chevron’s sole discretion.",
+            "The Fuel Discount cannot be utilised by Cardmembers in conjunction with any other offer, card discount or promotion.",
+            "The Fuel Discount is applicable to fuel purchases only. No discounts or rebates are accorded to other purchases, such as StarMart items.",
+            "Chevron reserves the right to run fuel purchase promotions and other discount programs (“Other Promotions”) from time to time at the Caltex service stations, where terms and conditions may not permit the Cardmembers to enjoy the Fuel Discount in addition to the Other Promotions. The onus shall be on each Cardholder to determine the most advantageous way of achieving the highest level of discount for fuel purchases and other privileges and benefits during any such retail promotions.",
+            "In the event of any refund (in part or full) or cancelled transactions, Citibank and/or Caltex has the right to cancel the “promotion” offered.",
+            "Citibank is not a supplier of the product/service purchased and will not accept any liability in relation Thereto.",
+            "Citibank’s and Caltex’s decision on all matters relating to the Promotion will be determined at their reasonable discretion and is final and binding on all participants.",
+            "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with Caltex.",
+            "Citibank and Caltex reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time.",
+            "“Citibank” refers to Citibank Singapore Limited and “Caltex” refers to Chevron Singapore Pte. Ltd."
+        ],
+        "anchorId": "sg-img-284683"
     }
 ]
