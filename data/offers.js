@@ -21557,5 +21557,40 @@ window.OFFERS_DATA =
             "\"Citibank\" refers to Citibank Singapore Limited and “HP” refers to HP Inc."
         ],
         "anchorId": "sg-img-131965"
+    },
+    {
+        "offerNumber": 552,
+        "merchantId": "813292",
+        "merchantName": "Asus",
+        "validity": "01-Dec-26 To 31-Dec-26",
+        "validFrom": "2026-12-01",
+        "validTo": "2026-12-31",
+        "offerType": "Shopping",
+        "offerSubType": "Electronics",
+        "offerTagName": "NULL",
+        "offerName": "S$70 OFF ASUS Business Laptops min spend of S$1,000 + Free Gift",
+        "location": "Singapore",
+        "name": "Joseph Lim",
+        "offerImage": "offer_merc_image_813292.jpg",
+        "offerDescriptions": [
+            "S$70 OFF ASUS Business Laptops with min spend of S$1,000 + Free Gift at https://sg.store.asus.com/citi-bank"
+        ],
+        "offerTermsAndConditions": [
+            "Promotion period is valid from 1 Dec 2026 – 31 Dec 2026 (Both days inclusive), while stock last.",
+            "Promotion will be fulfilled by https://sg.store.asus.com/citi-bank when cardmembers use Citi Cards and Promo Code AsusCiti70 during checkout.",
+            "Payment must be charged using Citi Card.",
+            "Promotion not eligible for Purchasing Card / Citi Travel Lodge Card / Citi Travel Account.",
+            "Promotion is valid for online purchases at https://sg.store.asus.com/citi-bank",
+            "Promotion is applicable to full payment transactions only and not valid for Instalment Payments.",
+            "Promotion not eligible for use with e-wallets.",
+            "https://sg.store.asus.com/citi-bank reserves the right to cancel suspicious orders without prior notice.",
+            "Other https://sg.store.asus.com/citi-bank terms and conditions apply.",
+            "This Promotion is not refundable or exchangeable for cash or other reward items from Citibank.",
+            "Citibank's decision on all matters relating to the Promotion will be determined in its reasonable discretion and is final and binding on all participants.",
+            "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties. Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the products and/or services shall be resolved directly with https://sg.store.asus.com/citi-bank",
+            "Citibank and https://sg.store.asus.com/citi-bank reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time.",
+            "\"Citibank\" refers to Citibank Singapore Limited and “https://sg.store.asus.com/citi-bank” refers to ASUS Global Pte Ltd."
+        ],
+        "anchorId": "sg-img-813292"
     }
 ]
