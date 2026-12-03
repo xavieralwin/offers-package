@@ -21672,12 +21672,12 @@ window.OFFERS_DATA =
         "offerType": "Shopping",
         "offerSubType": "Electronics",
         "offerTagName": "NULL",
-        "offerName": "Up To $200 Off ASUS Laptops and Desktops",
+        "offerName": "Up To S$200 Off ASUS Laptops and Desktops",
         "location": "Singapore",
         "name": "Joseph Lim",
         "offerImage": "offer_merc_image_695284.jpg",
         "offerDescriptions": [
-            "Up To $200 Off ASUS Laptops and Desktops at https://sg.store.asus.com/ with Promo Code: ASUSC1TL"
+            "Up To S$200 Off ASUS Laptops and Desktops at https://sg.store.asus.com/ with Promo Code: ASUSC1TL"
         ],
         "offerTermsAndConditions": [
             "Promotion period is valid from 16 Oct 2026 – 30 Sep 2027 (Both days inclusive), while stock last.",
