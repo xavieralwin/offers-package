@@ -1050,17 +1050,30 @@
     section.className = 'offer-modal__terms';
     addText(section, 'h3', 'offer-modal__section-title', ui().offerTermsTitle);
 
-    const terms = Array.isArray(offer.offerTermsAndConditions) ? offer.offerTermsAndConditions.map(formatTermForBullets).filter(function (term) {
+    const rawTerms = Array.isArray(offer.offerTermsAndConditions) ? offer.offerTermsAndConditions : [];
+    const useNumberedTerms = String(offer.offerTermsFormat || '').toLowerCase() === 'numbered';
+    const hasExplicitNumbers = useNumberedTerms && rawTerms.some(function (term) {
+      return /^\s*(?:\d{1,2}|[ivxlcdm]{1,6})[.)]\s+/i.test(String(term == null ? '' : term));
+    });
+
+    const terms = rawTerms.map(function (term) {
+      if (hasExplicitNumbers) return String(term == null ? '' : term).trim();
+      return formatTermForBullets(term);
+    }).filter(function (term) {
       return term !== '';
-    }) : [];
+    });
     if (!terms.length) {
       addText(section, 'p', 'empty-description', ui().termsMissing);
       parent.appendChild(section);
       return;
     }
 
-    const list = document.createElement('ul');
-    list.className = 'offer-modal__terms-list';
+    const list = document.createElement(useNumberedTerms && !hasExplicitNumbers ? 'ol' : 'ul');
+    list.className = 'offer-modal__terms-list' + (
+      hasExplicitNumbers
+        ? ' offer-modal__terms-list--preserved'
+        : (useNumberedTerms ? ' offer-modal__terms-list--decimal' : '')
+    );
     list.id = 'offerModalTermsList';
     terms.forEach(function (term, index) {
       const li = document.createElement('li');

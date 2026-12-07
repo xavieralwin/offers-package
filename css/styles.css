@@ -459,6 +459,10 @@ main { display: block; }
   overflow-wrap: anywhere;
 }
 .offer-modal__terms-list li::marker { color: var(--color-primary); font-size: .92em; }
+.offer-modal__terms-list--decimal { list-style: decimal outside; }
+.offer-modal__terms-list--decimal li::marker { font-weight: var(--fw-700); }
+.offer-modal__terms-list--preserved { padding-inline-start: 0; list-style: none; }
+.offer-modal__terms-list--preserved li { padding-inline-start: 0; }
 .offer-modal__terms-list li:last-child { margin-bottom: 0; }
 .show-terms-button { margin: 12px 0 0; padding: 0; border: 0; background: transparent; color: var(--color-primary); font-size: 13px; font-weight: 700; }
 .show-terms-button:hover { text-decoration: underline; }
