@@ -11573,7 +11573,7 @@ window.OFFERS_DATA =
       "offerImage": "offer_merc_image_355080.jpg",
       "offerDescriptions": [
         "Citi Cardholders can undertake their annual health screening at Chi Longevity at Four Seasons Hotel Singapore with additional integrated healthy longevity assessments health coaching a cognitive and physical training session and access to fitness and recovery facilities included.",
-        "1. Comprehensive 1:1 Brain & Body Assessment (60 minutes)",
+        "[[highlight-nodot]]1. Comprehensive 1:1 Brain & Body Assessment (60 minutes)[[/highlight-nodot]]",
         "Clinically validated cognitive testing",
         "Detailed brain performance evaluation",
         "Brain & Body dual-task testing",
@@ -11582,11 +11582,11 @@ window.OFFERS_DATA =
         "Balance and stability assessment",
         "Upper and lower body muscle tests",
         "Gamified drills to measure reaction time memory executive function and more",
-        "2. Initial Exploratory Consultation with a Longevity Expert",
+        "[[highlight-nodot]]2. Initial Exploratory Consultation with a Longevity Expert[[/highlight-nodot]]",
         "Discuss your health goals and concerns",
         "Learn the fundamentals of longevity and preventive health",
         "Explore personalised next steps to support your long-term health",
-        "3. Recovery Experience",
+        "[[highlight-nodot]]3. Recovery Experience[[/highlight-nodot]]",
         "Complete your visit with access to the four season’s hotel steam and sauna room allowing you to unwind in a luxury five-star setting"
       ],
       "offerDescriptionBlocks": [
