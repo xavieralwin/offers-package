@@ -19825,6 +19825,7 @@ window.HK_OFFERS_EN =
         "offerDescriptions": [
             "Enjoy 12% off designated dinner set menu at Tim Ho Wan with Citi Credit Cards, Debit Cards and Commercial Cards."
         ],
+        "offerTermsFormat": "numbered",
         "offerTermsAndConditions": [
             "General Terms and Conditions:",
             "1. Unless otherwise specified, the Offer (as defined in clause 17) applies to cardholders of Citi Credit Cards, Debit Cards and Commercial Cards issued by Citibank (Hong Kong) Limited (“Citibank”) (“Eligible Cards”) (“Cardholders”). Tim Ho Wan (“Merchant”) may reject an Eligible Card if their payment system cannot handle some of the Eligible Card type, please contact the respective merchant for details. Unless otherwise specified, Cardholders are required to state their intention to enjoy the offer(s) to the respective merchant prior to payment and settle the whole payment by respective Eligible Cards in order to enjoy the offer(s) from the respective merchant.",
