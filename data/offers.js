@@ -21426,8 +21426,8 @@ window.OFFERS_DATA =
       "name": "Joseph Lim",
       "offerImage": "offer_merc_image_258891.jpg",
       "offerDescriptions": [
-        "• S$20 off minimum spend of $899 with Citi Cards at COURTS (Limited Redemptions)",
-        "• S$50 off minimum spend of $1,899 with Citi Cards at COURTS (Limited Redemptions)"
+        "S$20 off min spend of S$899 with Citi Cards at COURTS (Limited Redemptions)",
+        "S$50 off min spend of S$1,899 with Citi Cards at COURTS (Limited Redemptions)"
       ],
       "offerTermsAndConditions": [
         "Promotion period is from 21 Nov 2026 – 20 Dec 2026 (both days inclusive), while stocks last.",
@@ -21640,15 +21640,15 @@ window.OFFERS_DATA =
       "name": "Dylan Xie",
       "offerImage": "offer_merc_image_284683.jpg",
       "offerDescriptions": [
-        "S$7 off New Moon, Skylight or Eu Yan Sang brand products with min. S$60 gross fuel spend",
-        "S$4 off On Kee or Fortune brand products with min. S$60 gross fuel spend"
+        "S$7 off New Moon, Skylight, Fortune brand products or Super Grade Gift Pack/Hamper with min. S$60 gross fuel spend",
+        "S$3 off On Kee, Flying Wheel brand products or Super Grade 2s set with min. S$60 gross fuel spend "
       ],
       "offerTermsAndConditions": [
         "Promotion is valid from 15 December 2026 – 28 February 2027, both dates inclusive.",
         "Payment must be charged to a Citi Credit Card or Citibank Debit Card.",
         "The gross fuel purchase amount shall be based on the prevailing fuel pump prices at each participating Caltex service station.",
-        "Enjoy S$7 off New Moon, Skylight or Eu Yan Sang brand products with min. S$60 gross fuel spend with Citi Credit Card or Citibank Debit Card.",
-        "Enjoy S$4 off On Kee or Fortune brand products with min. S$60 gross fuel spend with Citi Credit Card or Citibank Debit Card.",
+        "Enjoy S$7 off New Moon,Skylight, Fortune brand products or Super Grade Gift Pack or Super Grade Hamper with min. S$60 gross fuel spend with Citi Credit Card or Citibank Debit Card.",
+        "Enjoy S$3 off On Kee, Flying Wheel brand products or Super Grade 2s set with min. S$60 gross fuel spend with Citi Credit Card or Citibank Debit Card.",
         "Promotion is available at all participating Caltex service stations in Singapore and is subject to change from time to time at Chevron’s sole discretion.",
         "The Fuel Discount cannot be utilised by Cardmembers in conjunction with any other offer, card discount or promotion.",
         "The Fuel Discount is applicable to fuel purchases only. No discounts or rebates are accorded to other purchases, such as StarMart items.",
@@ -21732,5 +21732,124 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited, \"Mastercard\" refers to \"Mastercard Asia/Pacific Pte Ltd\" and \"Shopee\" refers to Shopee Singapore Private Limited."
       ],
       "anchorId": "sg-img-287610"
+    },
+    {
+      "offerNumber": 557,
+      "merchantId": "659270",
+      "merchantName": "Lazada 12.12 All-Out Year End Sale",
+      "validity": "07-Dec-26 To 17-Dec-26",
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-17",
+      "offerType": "Shopping",
+      "offerSubType": "Online",
+      "offerTagName": "NULL",
+      "offerName": "S$12 off min. S$200 spend",
+      "location": "Singapore",
+      "name": "Clarissa Mok",
+      "offerImage": "offer_merc_image_659270.jpg",
+      "offerDescriptions": [
+        "Mastercard Exclusive:",
+        "S$5 off min. S$80 spend",
+        "S$20 off min. S$249 spend",
+        "(Limited redemptions)"
+      ],
+      "offerTermsAndConditions": [
+        "Promotion Period: The Promotion shall run from 7 December 2026 2000 hrs to 17 December 2026 2359 hrs.",
+        "Validity Period: Vouchers are valid only during the Promotion Period.",
+        "Availability: Vouchers are limited in quantity and subject to availability.",
+        "Redemptions: Each customer may only redeem one (1) Voucher. Redemption of the voucher is on a first-come-first-serve basis and subject to availability. Each voucher is for single use only.",
+        "Spend Criteria: Customer must meet the minimum spend criteria of the Voucher: S$5 off with min. spend S$80; S$20 off with min. spend of S$249.",
+        "Payment must be charged using Citi Mastercard Credit Card or Citibank Mastercard Debit Card.",
+        "Promotion not eligible for Purchasing Card / Citi Travel Lodge Card / Citi Travel Account.",
+        "Customers may only use their Citi Mastercard applicable purchases and orders made on the Singapore Lazada mobile application (iOS or Android) or website to enjoy the Promotion.",
+        "Customers may only collect the promotional vouchers (“Vouchers”) from Lazada’s mobile application (iOS or Android) or website.",
+        "Collected Vouchers will be automatically applied only at the checkout payment page when a participating card is used by the customer.",
+        "Vouchers are applicable only for Lazada purchases or orders.",
+        "Vouchers are not applicable for delivery or shipping charges, or over the phone purchases.",
+        "Vouchers may not be used together with other bank promotions, offers, vouchers, rebates or privileges except for free shipping, sellers’ vouchers and Lazada platform vouchers.",
+        "Vouchers may not be used on the following products: Digital goods*; jewellery/ gold. *Vouchers may be used for selected digital goods at Lazada’s sole discretion at any time",
+        "All other Lazada terms and conditions shall apply.",
+        "Citibank, Mastercard and Lazada’s decision on all matters relating to the Promotion will be final and binding on all participants. No correspondence or appeal shall be entertained by Citibank, Mastercard and Lazada. In the event of any inconsistency between these terms and conditions and any brochure, marketing or promotional material relating to the Promotion, these terms and conditions shall prevail.",
+        "Citibank and Mastercard shall not be responsible for the quality, merchantability or fitness for any purpose or any other aspect of the Promotion or any product/service relating to the Promotion. Notwithstanding anything herein, Citibank and Mastercard shall not at any time be responsible or held liable for any defect or malfunction in any product or the deficiency in any service provided, and/or any loss, injury, damage or harm suffered or incurred by or in connection with the use of the Promotion, or any product/service relating to the Promotion, by any person. All disputes about the quality or performance of the products and/or services shall be resolved directly with Lazada.",
+        "Citibank, Mastercard and Lazada reserve the right at their absolute discretion to terminate the Promotion or vary, delete or add to the Promotion, or amend any of these terms and conditions, at any time without notice including without limitation, the dates of the Promotion.",
+        "“Citibank” refers to Citibank Singapore Limited, “Mastercard” refers to “Mastercard Asia/Pacific Pte Ltd” and \"Lazada\" refers to Lazada Singapore Pte. Ltd."
+      ],
+      "anchorId": "sg-img-659270"
+    },
+    {
+      "offerNumber": 558,
+      "merchantId": "196119",
+      "merchantName": "Taobao 12.12 Sale",
+      "validity": "09-Dec-26 To 14-Dec-26",
+      "validFrom": "2026-12-09",
+      "validTo": "2026-12-14",
+      "offerType": "Shopping",
+      "offerSubType": "Online",
+      "offerTagName": "NULL",
+      "offerName": "S$12 off min. S$200 spend",
+      "location": "Singapore",
+      "name": "Clarissa Mok",
+      "offerImage": "offer_merc_image_196119.jpg",
+      "offerDescriptions": [
+        "Mastercard Exclusive:",
+        "S$12 off min. S$200 spend",
+        "(Limited redemptions)"
+      ],
+      "offerTermsAndConditions": [
+        "12.12 Terms and Conditions:",
+        "Promotion period is from 9 Dec to 14 Dec 2026, 8pm daily (both days inclusive), unless otherwise stated.",
+        "Limited redemptions available during the promotion period.",
+        "General Terms and Conditions:",
+        "Promotion is only valid for payment charged in Singapore dollars (SGD).",
+        "Promotion is valid for checkout at a maximum of twenty-five (25) stores.",
+        "Offer cannot be claimed after the purchase is completed.",
+        "Promotion cannot be exchanged for cash or other products, and is non-transferable and non-cumulative, and cannot be used in conjunction with any other discount, cashback sites, promotions, rewards, loyalty programs, discounted items and fixed price items.",
+        "Promotion is applicable only for Citi Mastercard Cardmembers.",
+        "Promotion not eligible for Purchasing Card / Citi Travel Lodge Card / Citi Travel Account.",
+        "Citi Cardmembers may contact Taobao directly via Taobao iOS and Android mobile applications, in the event of any disputes regarding the Promotion.",
+        "Citibank, Mastercard and Taobao’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+        "Citibank and Mastercard shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank and Mastercard shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the products and/or services shall be resolved directly with third parties/Taobao except for any disputes in relation to payment services.",
+        "Citibank, Mastercard and Taobao reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time.",
+        "\"Citibank\" refers to Citibank Singapore Limited, “Mastercard” refers to “Mastercard Asia/Pacific Pte Ltd” and \"Taobao\" refers to Allygrowth (Singapore) Internet Information Technology Pte. Ltd."
+      ],
+      "anchorId": "sg-img-196119"
+    },
+    {
+      "offerNumber": 559,
+      "merchantId": "598595",
+      "merchantName": "Grab Malaysia",
+      "validity": "15-Dec-26 To 28-Feb-27",
+      "validFrom": "2026-12-15",
+      "validTo": "2027-02-28",
+      "offerType": "Travel",
+      "offerSubType": "Tours & Experiences",
+      "offerTagName": "NULL",
+      "offerName": "Up to RM15 off when you spend with your Citi Mastercard",
+      "location": "Singapore",
+      "name": "Dylan Xie",
+      "offerImage": "offer_merc_image_598595.jpg",
+      "offerDescriptions": [
+        "Food: RM8 off with a minimum spend of RM80* (Promo code: CITIMCFOOD)",
+        "Mart: RM15 off with a minimum spend of RM150^ (Promo code: CITIMCMART)",
+        "Ride: RM5 off with a minimum spend of RM30^^ (Promo code: CITIMCRIDE)"
+      ],
+      "offerTermsAndConditions": [
+        "Offer valid when payment is made with any Citi Mastercard.",
+        "*RM8 off minimum spend RM80 for GrabFood using a Citi Mastercard offer is valid for limited redemptions from 15 December 2026 to 28 February 2027.",
+        "*Citi Mastercard cardmembers must enter the Promo Code \"CITIMCFOOD\" upon checkout for successful redemption.",
+        "^RM15 off minimum spend RM150 on GrabMart using a Citi Mastercard offer is valid for limited redemptions from 15 December 2026 to 28 February 2027.",
+        "^Citi Mastercard cardmembers must enter the Promo Code \"CITIMCMART\" upon checkout for successful redemption.",
+        "^^RM5 off minimum spend RM30 on GrabRide using a Citi Mastercard offer is valid for limited redemptions from 15 December 2026 to 28 February 2027.",
+        "^^Citi Mastercard cardmembers must enter the Promo Code \"CITIMCRIDE\" upon checkout for successful redemption.",
+        "Under the Promotion, a Citi Mastercard Cardmember must charge the booking/order to his/her Citi Card in respect of purchases made via the Grab App to enjoy the offers.",
+        "Users are required to have an existing Grab account with a verified email address and latest Grab app in order to buy vouchers, pay for onsite meals through the Grab app.",
+        "Offer is valid for limited redemptions daily.",
+        "Availability of redemptions are limited in quantity and are subject to availability.",
+        "Citibank's, Mastercard's and Grab’s decision on all matters relating to the Promotion will be determined in its reasonable discretion and is final and binding on all participants.",
+        "Citibank and Mastercard shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties. Citibank and Mastercard shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the products and/or services shall be resolved directly with Grab and/or restaurant.",
+        "Citibank, Mastercard and Grab reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time.",
+        "\"Citibank\" refers to Citibank Singapore Limited, \"Mastercard\" refers to Mastercard Asia/Pacific Pte Ltd and \"Grab\" refers to GrabCar Pte Ltd and MyTeksi Sdn. Bhd."
+      ],
+      "anchorId": "sg-img-598595"
     }
   ]
