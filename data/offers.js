@@ -22216,5 +22216,107 @@ window.OFFERS_DATA =
         "“Citibank\" refers to Citibank Singapore Limited. The terms “EN Dining”, “EN Yeoh’s Bak Kut Teh”, “Wa-EN Wagyu Yakiniku”, “Aburi-EN”, “Kiwami Ramen & Gyoza Bar”, “Tempura-EN”, “Monster Curry”, “Monster Planet”, “Tonkatsu ENbiton”, “Nikutosake”, “Bari Bari Grand”, “Bari Bari Steak” and \"EN Group” refers to En Dining Bar Holdings Pte Ltd."
       ],
       "anchorId": "sg-img-847522"
+    },
+    {
+        "offerNumber": 569,
+        "merchantId": "769493",
+        "merchantName": "Monster Planet",
+        "validity": "01-Jan-27 To 31-Dec-27",
+        "validFrom": "2027-01-01",
+        "validTo": "2027-12-31",
+        "offerType": "Dining",
+        "offerSubType": "Japanese",
+        "offerTagName": "NULL",
+        "offerName": "Complimentary Mocktail with a min spend of S$50",
+        "location": "Singapore",
+        "name": "Vincent Lim",
+        "offerImage": "offer_merc_image_769493.jpg",
+        "offerDescriptions": [
+            "Complimentary Mocktail (U.P. S$5.90++) with a min spend of S$50",
+            "Terms & Condition Apply"
+        ],
+        "offerTermsAndConditions": [
+            "The Promotion period is from 1 Jan to 31 Dec 2027.",
+            "Payment must be charged to a Citi Credit Card or Citibank Debit Card.",
+            "Visit engroup.com.sg for full outlet details.",
+            "Limited to one complimentary dish per table per bill per visit, while stocks last. Strictly no splitting or combining of bills.",
+            "Complimentary dish is not exchangeable for other items or cash, and may be subject to change.",
+            "Not applicable on eve of Public Holidays, Holidays and special occasions (e.g. Valentine’s Day, Mother’s Day, Father’s Day etc)",
+            "Valid for dine-in only, not valid for takeaway or delivery.",
+            "Minimum spend requirement is excluding service charge and prevailing government taxes (GST).",
+            "Citibank's and EN Group’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+            "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with EN Group.",
+            "Citibank and EN Group reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time.",
+            "“Citibank\" refers to Citibank Singapore Limited. The terms “EN Dining”, “EN Yeoh’s Bak Kut Teh”, “Wa-EN Wagyu Yakiniku”, “Aburi-EN”, “Kiwami Ramen & Gyoza Bar”, “Tempura-EN”, “Monster Curry”, “Monster Planet”, “Tonkatsu ENbiton”, “Nikutosake”, “Bari Bari Grand”, “Bari Bari Steak” and \"EN Group” refers to En Dining Bar Holdings Pte Ltd."
+        ],
+        "anchorId": "sg-img-769493"
+    },
+    {
+        "offerNumber": 570,
+        "merchantId": "809157",
+        "merchantName": "Nikutosake",
+        "validity": "01-Jan-27 To 31-Dec-27",
+        "validFrom": "2027-01-01",
+        "validTo": "2027-12-31",
+        "offerType": "Dining",
+        "offerSubType": "Japanese",
+        "offerTagName": "NULL",
+        "offerName": "Complimentary Butter Corn with a min spend of S$55",
+        "location": "Singapore",
+        "name": "Vincent Lim",
+        "offerImage": "offer_merc_image_809157.jpg",
+        "offerDescriptions": [
+            "Complimentary Butter Corn (U.P. S$5.90++) with a min spend of S$55",
+            "Terms & Condition Apply"
+        ],
+        "offerTermsAndConditions": [
+            "The Promotion period is from 1 Jan to 31 Dec 2027.",
+            "Payment must be charged to a Citi Credit Card or Citibank Debit Card.",
+            "Visit engroup.com.sg for full outlet details.",
+            "Limited to one complimentary dish per table per bill per visit, while stocks last. Strictly no splitting or combining of bills.",
+            "Complimentary dish is not exchangeable for other items or cash, and may be subject to change.",
+            "Not applicable on eve of Public Holidays, Holidays and special occasions (e.g. Valentine’s Day, Mother’s Day, Father’s Day etc)",
+            "Valid for dine-in only, not valid for takeaway or delivery.",
+            "Minimum spend requirement is excluding service charge and prevailing government taxes (GST).",
+            "Citibank's and EN Group’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+            "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with EN Group.",
+            "Citibank and EN Group reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time.",
+            "“Citibank\" refers to Citibank Singapore Limited. The terms “EN Dining”, “EN Yeoh’s Bak Kut Teh”, “Wa-EN Wagyu Yakiniku”, “Aburi-EN”, “Kiwami Ramen & Gyoza Bar”, “Tempura-EN”, “Monster Curry”, “Monster Planet”, “Tonkatsu ENbiton”, “Nikutosake”, “Bari Bari Grand”, “Bari Bari Steak” and \"EN Group” refers to En Dining Bar Holdings Pte Ltd."
+        ],
+        "anchorId": "sg-img-809157"
+    },
+    {
+        "offerNumber": 571,
+        "merchantId": "703647",
+        "merchantName": "Tempura-EN",
+        "validity": "01-Jan-27 To 31-Dec-27",
+        "validFrom": "2027-01-01",
+        "validTo": "2027-12-31",
+        "offerType": "Dining",
+        "offerSubType": "Japanese",
+        "offerTagName": "NULL",
+        "offerName": "Complimentary Cold Tofu with Special Dressing with a min spend of S$80",
+        "location": "Singapore",
+        "name": "Vincent Lim",
+        "offerImage": "offer_merc_image_703647.jpg",
+        "offerDescriptions": [
+            "Complimentary Cold Tofu with Special Dressing (S$6++) with a min spend of S$80",
+            "Terms & Condition Apply"
+        ],
+        "offerTermsAndConditions": [
+            "The Promotion period is from 1 Jan to 31 Dec 2027.",
+            "Payment must be charged to a Citi Credit Card or Citibank Debit Card.",
+            "Visit engroup.com.sg for full outlet details.",
+            "Limited to one complimentary dish per table per bill per visit, while stocks last. Strictly no splitting or combining of bills.",
+            "Complimentary dish is not exchangeable for other items or cash, and may be subject to change.",
+            "Not applicable on eve of Public Holidays, Holidays and special occasions (e.g. Valentine’s Day, Mother’s Day, Father’s Day etc)",
+            "Valid for dine-in only, not valid for takeaway or delivery.",
+            "Minimum spend requirement is excluding service charge and prevailing government taxes (GST).",
+            "Citibank's and EN Group’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+            "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with EN Group.",
+            "Citibank and EN Group reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time.",
+            "“Citibank\" refers to Citibank Singapore Limited. The terms “EN Dining”, “EN Yeoh’s Bak Kut Teh”, “Wa-EN Wagyu Yakiniku”, “Aburi-EN”, “Kiwami Ramen & Gyoza Bar”, “Tempura-EN”, “Monster Curry”, “Monster Planet”, “Tonkatsu ENbiton”, “Nikutosake”, “Bari Bari Grand”, “Bari Bari Steak” and \"EN Group” refers to En Dining Bar Holdings Pte Ltd."
+        ],
+        "anchorId": "sg-img-703647"
     }
-  ]
+]
