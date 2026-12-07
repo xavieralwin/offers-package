@@ -993,20 +993,27 @@
 
   function appendHighlightedText(node, value, highlightWholeNode) {
     const raw = value == null ? '' : String(value);
-    const fullMatch = highlightWholeNode && raw.trim().match(/^\[\[highlight\]\]((?:(?!\[\[\/?highlight\]\])[\s\S])+)\[\[\/highlight\]\]$/i);
+    const trimmed = raw.trim();
+    const noDotMatch = highlightWholeNode && trimmed.match(/^\[\[highlight-nodot\]\]((?:(?!\[\[\/?highlight-nodot\]\])[\s\S])+)\[\[\/highlight-nodot\]\]$/i);
+    if (noDotMatch) {
+      node.classList.add('offer-text-highlight', 'offer-text-highlight--no-dot');
+      node.textContent = noDotMatch[1];
+      return;
+    }
+    const fullMatch = highlightWholeNode && trimmed.match(/^\[\[highlight\]\]((?:(?!\[\[\/?highlight\]\])[\s\S])+)\[\[\/highlight\]\]$/i);
     if (fullMatch) {
       node.classList.add('offer-text-highlight');
       node.textContent = fullMatch[1];
       return;
     }
-    const parts = raw.split(/(\[\[highlight\]\][\s\S]*?\[\[\/highlight\]\])/gi);
+    const parts = raw.split(/(\[\[(?:highlight-nodot|highlight)\]\][\s\S]*?\[\[\/(?:highlight-nodot|highlight)\]\])/gi);
     parts.forEach(function (part) {
       if (!part) return;
-      const match = part.match(/^\[\[highlight\]\]([\s\S]*?)\[\[\/highlight\]\]$/i);
+      const match = part.match(/^\[\[(highlight-nodot|highlight)\]\]([\s\S]*?)\[\[\/\1\]\]$/i);
       if (match) {
         const span = document.createElement('span');
         span.className = 'offer-text-highlight';
-        span.textContent = match[1];
+        span.textContent = match[2];
         node.appendChild(span);
       } else {
         node.appendChild(document.createTextNode(part));
