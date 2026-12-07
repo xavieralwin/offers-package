@@ -11573,7 +11573,7 @@ window.OFFERS_DATA =
       "offerImage": "offer_merc_image_355080.jpg",
       "offerDescriptions": [
         "Citi Cardholders can undertake their annual health screening at Chi Longevity at Four Seasons Hotel Singapore with additional integrated healthy longevity assessments health coaching a cognitive and physical training session and access to fitness and recovery facilities included.",
-        "Comprehensive 1:1 Brain & Body Assessment (60 minutes)",
+        "1. Comprehensive 1:1 Brain & Body Assessment (60 minutes)",
         "Clinically validated cognitive testing",
         "Detailed brain performance evaluation",
         "Brain & Body dual-task testing",
@@ -11588,6 +11588,51 @@ window.OFFERS_DATA =
         "Explore personalised next steps to support your long-term health",
         "3. Recovery Experience",
         "Complete your visit with access to the four season’s hotel steam and sauna room allowing you to unwind in a luxury five-star setting"
+      ],
+      "offerDescriptionBlocks": [
+        {
+          "type": "paragraph",
+          "text": "Citi Cardholders can undertake their annual health screening at Chi Longevity at Four Seasons Hotel Singapore with additional integrated healthy longevity assessments health coaching a cognitive and physical training session and access to fitness and recovery facilities included."
+        },
+        {
+          "type": "heading",
+          "text": "1. Comprehensive 1:1 Brain & Body Assessment (60 minutes)"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Clinically validated cognitive testing",
+            "Detailed brain performance evaluation",
+            "Brain & Body dual-task testing",
+            "Cardiovascular fitness test",
+            "Body composition analysis",
+            "Balance and stability assessment",
+            "Upper and lower body muscle tests",
+            "Gamified drills to measure reaction time memory executive function and more"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "2. Initial Exploratory Consultation with a Longevity Expert"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Discuss your health goals and concerns",
+            "Learn the fundamentals of longevity and preventive health",
+            "Explore personalised next steps to support your long-term health"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "3. Recovery Experience"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Complete your visit with access to the four season’s hotel steam and sauna room allowing you to unwind in a luxury five-star setting"
+          ]
+        }
       ],
       "offerTermsAndConditions": [
         "Offer period is from 1 September 2026 to 31 August 2027 (both days inclusive) unless otherwise stated.",
@@ -11621,7 +11666,7 @@ window.OFFERS_DATA =
         },
         {
           "type": "heading",
-          "text": "Comprehensive 1:1 Brain & Body Assessment (60 minutes)"
+          "text": "1. Comprehensive 1:1 Brain & Body Assessment (60 minutes)"
         },
         {
           "type": "bullets",
@@ -21851,5 +21896,87 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited, \"Mastercard\" refers to Mastercard Asia/Pacific Pte Ltd and \"Grab\" refers to GrabCar Pte Ltd and MyTeksi Sdn. Bhd."
       ],
       "anchorId": "sg-img-598595"
+    },
+    {
+      "offerNumber": 560,
+      "merchantId": "583374",
+      "merchantName": "Bari Bari Grand",
+      "validity": "01-Jan-27 To 31-Dec-27",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-12-31",
+      "offerType": "Dining",
+      "offerSubType": "Japanese",
+      "offerTagName": "NULL",
+      "offerName": "Complimentary Truffle Cheese Fries with a min spend of S$80",
+      "location": "Singapore",
+      "name": "Vincent Lim",
+      "offerImage": "offer_merc_image_583374.jpg",
+      "offerDescriptions": [
+        "Complimentary Truffle Cheese Fries (U.P. S$9++) with a min spend of S$80",
+        "Terms & Condition Apply"
+      ],
+      "offerTermsAndConditions": [
+        "The Promotion period is from 1 Jan to 31 Dec 2027.",
+        "Payment must be charged to a Citi Credit Card or Citibank Debit Card.",
+        "Visit engroup.com.sg for full outlet details.",
+        "Limited to one complimentary dish per table per bill per visit, while stocks last. Strictly no splitting or combining of bills.",
+        "Complimentary dish is not exchangeable for other items or cash, and may be subject to change.",
+        "Not applicable on eve of Public Holidays, Holidays and special occasions (e.g. Valentine’s Day, Mother’s Day, Father’s Day etc)",
+        "Valid for dine-in only, not valid for takeaway or delivery.",
+        "Minimum spend requirement is excluding service charge and prevailing government taxes (GST).",
+        "Citibank's and EN Group’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+        "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with EN Group.",
+        "Citibank and EN Group reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time.",
+        "“Citibank\" refers to Citibank Singapore Limited. The terms “EN Dining”, “EN Yeoh’s Bak Kut Teh”, “Wa-EN Wagyu Yakiniku”, “Aburi-EN”, “Kiwami Ramen & Gyoza Bar”, “Tempura-EN”, “Monster Curry”, “Monster Planet”, “Tonkatsu ENbiton”, “Nikutosake”, “Bari Bari Grand”, “Bari Bari Steak” and \"EN Group” refers to En Dining Bar Holdings Pte Ltd."
+      ],
+      "anchorId": "sg-img-583374"
+    },
+    {
+      "offerNumber": 561,
+      "merchantId": "839478",
+      "merchantName": "Hoiana Resort & Golf",
+      "validity": "01-Jan-27 To 31-Dec-27",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-12-31",
+      "offerType": "Travel",
+      "offerSubType": "Hotels",
+      "offerTagName": "NULL",
+      "offerName": "Book 3 Consecutive Nights, Enjoy 1 Complimentary Night!",
+      "location": "Singapore",
+      "name": "Dylan Xie",
+      "offerImage": "offer_merc_image_839478.jpg",
+      "offerDescriptions": [
+        "Enjoy more rewarding stays with an exclusive getaway privilege at Hoiana Resort & Golf, Vietnam, specially for Citi cardholders.",
+        "BOOK 3 CONSECUTIVE NIGHTS, ENJOY 1 COMPLIMENTARY NIGHT!",
+        "Make the most of your getaway at your choice of:",
+        "🌊 New World Hoiana Beach Resort",
+        "🏨 New World Hoiana Hotel",
+        "Whether you're seeking a relaxing beachfront escape or a memorable holiday, enjoy more time to experience the best of Hoiana.",
+        "How to redeem the offer:",
+        "Reservations must be made through the designated booking link provided by Hoiana or by contacting Hoiana Resort & Golf directly:",
+        "Booking link: https://reservations.hoiana.com/?Chain=27567&level=hotel&arrive=2026-12-01&depart=2026-12-04&adult=2&child=0&promo=CITIBCARDHOLDER",
+        "Promo Code: CITIBCARDHOLDER",
+        "Hotline: +84 (0) 235 858 8888",
+        "Email: reservation@hoiana.com",
+        "Customers must present valid Citibank card upon redemption at check-in to enjoy the promotion at Hoiana Resort & Golf."
+      ],
+      "offerTermsAndConditions": [
+        "Offer will be available during the period from 1 January to 31 December 2027 both dates inclusive and stays to be completed within 31 December 2027.",
+        "Payment must be made using a Citi Credit/Debit Card to enjoy the promotion.",
+        "These terms and conditions apply to all offers unless otherwise specified.",
+        "The Special Offer is non-transferable and cannot be redeemed for cash or exchanged for other services.",
+        "The Special Offer may be redeemed only once (01) per guest during the Target Period.",
+        "The Special Offer cannot be combined together with other promotions or offers.",
+        "Redemption of the Special Offer is subject to room availability and is not valid on Public Holidays including 31 Dec – 01 Jan, TET holiday, Hung King Day, 30 Apr – 01 May, 01–02 Sep, 24–25 Dec.",
+        "Additional charges or surcharges may apply in accordance with the hotel’s prevailing policies.",
+        "Citi cardholders must be one of the guests staying to redeem the offer. Eligible guests are required to present valid Citi cards upon redemption.",
+        "For redeeming the Special Offer, advance reservation is required before check-in day via a designated booking link or promotion code.",
+        "Citibank and Hoiana Resort & Golf’s decision on all matters relating to the promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+        "Citibank and Hoiana Resort & Golf reserve the right at their reasonable discretion to vary add to or delete the promotion terms and/or terminate the promotion.",
+        "Citibank shall not be responsible for the quality merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss injury damage or harm suffered by or in connection with the products and/or services provided by third parties.",
+        "All disputes about quality or performance of the product and/or services shall be resolved directly with Hoiana Resort & Golf.",
+        "\"Citibank\" refers to Citibank Singapore Limited and “Hoiana Resort & Golf” refers to HOI AN SOUTH DEVELOPMENT LTD."
+      ],
+      "anchorId": "sg-img-839478"
     }
   ]
