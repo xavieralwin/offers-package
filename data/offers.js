@@ -22456,5 +22456,107 @@ window.OFFERS_DATA =
             "\"Citibank\" refers to Citibank Singapore Limited and “Samsung” refers to Samsung Electronics Singapore Pte Ltd."
         ],
         "anchorId": "sg-img-254953"
+    },
+    {
+        "offerNumber": 576,
+        "merchantId": "366012",
+        "merchantName": "Amrith",
+        "validity": "01-Jan-27 To 31-Mar-27",
+        "validFrom": "2027-01-01",
+        "validTo": "2027-03-31",
+        "offerType": "Dining",
+        "offerSubType": "Asian",
+        "offerTagName": "NULL",
+        "offerName": "15% off à la carte food menu only",
+        "location": "Singapore",
+        "name": "Vincent Lim",
+        "offerImage": "offer_merc_image_366012.jpg",
+        "offerDescriptions": [
+            "15% off à la carte food menu only",
+            "Terms & Condition Apply"
+        ],
+        "offerTermsAndConditions": [
+            "The Promotion period is from 1 Jan 2027 to 31 March 2027 (both dates inclusive).",
+            "Valid for dine-in only.",
+            "Not valid in conjunction with other discounts offers promotions privileges and vouchers.",
+            "Not applicable on beverages service charge and taxes.",
+            "Payment must with a Citibank Debit/Credit card to enjoy the promotion.",
+            "Not valid on eve of Public Holidays Public Holidays blackout dates and special occasions such as - Valentine's Day, Easter Sunday, Mother's Day, etc.",
+            "Citibank's and Poulose’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+            "Citibank shall not be responsible for the quality merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss injury damage or harm suffered by or in connection with the products and/or services provided by third parties.",
+            "All disputes about quality or performance of the product and/or services shall be resolved directly with Poulose.",
+            "Citibank and Poulose reserve the right at their reasonable discretion to vary add to or delete the Promotion terms and/or terminate the Promotion.",
+            "\"Citibank\" refers to Citibank Singapore Limited.",
+            "The term “Poulose” refers to Poulose Associate Pte Ltd"
+        ],
+        "anchorId": "sg-img-366012"
+    },
+    {
+        "offerNumber": 577,
+        "merchantId": "559019",
+        "merchantName": "Burma Social @ Tras Street and Siglap",
+        "validity": "01-Jan-27 To 31-Mar-27",
+        "validFrom": "2027-01-01",
+        "validTo": "2027-03-31",
+        "offerType": "Dining",
+        "offerSubType": "Asian",
+        "offerTagName": "NULL",
+        "offerName": "15% off à la carte food menu only",
+        "location": "Singapore",
+        "name": "Vincent Lim",
+        "offerImage": "offer_merc_image_559019.jpg",
+        "offerDescriptions": [
+            "15% off à la carte food menu only",
+            "Terms & Condition Apply"
+        ],
+        "offerTermsAndConditions": [
+            "The Promotion period is from 1 Jan 2027 to 31 March 2027 (both dates inclusive).",
+            "Valid for dine-in only.",
+            "Not valid in conjunction with other discounts offers promotions privileges and vouchers.",
+            "Not applicable on beverages service charge and taxes.",
+            "Payment must with a Citibank Debit/Credit card to enjoy the promotion.",
+            "Not valid on eve of Public Holidays Public Holidays blackout dates and special occasions such as - Valentine's Day, Easter Sunday, Mother's Day, etc.",
+            "Citibank's and Poulose’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+            "Citibank shall not be responsible for the quality merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss injury damage or harm suffered by or in connection with the products and/or services provided by third parties.",
+            "All disputes about quality or performance of the product and/or services shall be resolved directly with Poulose.",
+            "Citibank and Poulose reserve the right at their reasonable discretion to vary add to or delete the Promotion terms and/or terminate the Promotion.",
+            "\"Citibank\" refers to Citibank Singapore Limited.",
+            "The term “Poulose” refers to Poulose Associate Pte Ltd"
+        ],
+        "anchorId": "sg-img-559019"
+    },
+    {
+        "offerNumber": 578,
+        "merchantId": "927818",
+        "merchantName": "CALI @ Ascott Raffles Place and Park Avenue Rochester",
+        "validity": "01-Jan-27 To 31-Mar-27",
+        "validFrom": "2027-01-01",
+        "validTo": "2027-03-31",
+        "offerType": "Dining",
+        "offerSubType": "Western",
+        "offerTagName": "NULL",
+        "offerName": "15% off à la carte food menu only",
+        "location": "Singapore",
+        "name": "Vincent Lim",
+        "offerImage": "offer_merc_image_927818.jpg",
+        "offerDescriptions": [
+            "15% off à la carte food menu only",
+            "Terms & Condition Apply"
+        ],
+        "offerTermsAndConditions": [
+            "The Promotion period is from 1 Jan 2027 to 31 March 2027 (both dates inclusive).",
+            "Valid for dine-in only.",
+            "Not valid in conjunction with other discounts offers promotions privileges and vouchers.",
+            "Not applicable on beverages service charge and taxes.",
+            "Payment must with a Citibank Debit/Credit card to enjoy the promotion.",
+            "Not valid on eve of Public Holidays Public Holidays blackout dates and special occasions such as - Valentine's Day, Easter Sunday, Mother's Day, etc.",
+            "Citibank's and Poulose’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+            "Citibank shall not be responsible for the quality merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss injury damage or harm suffered by or in connection with the products and/or services provided by third parties.",
+            "All disputes about quality or performance of the product and/or services shall be resolved directly with Poulose.",
+            "Citibank and Poulose reserve the right at their reasonable discretion to vary add to or delete the Promotion terms and/or terminate the Promotion.",
+            "\"Citibank\" refers to Citibank Singapore Limited.",
+            "The term “Poulose” refers to Poulose Associate Pte Ltd"
+        ],
+        "anchorId": "sg-img-927818"
     }
 ]
