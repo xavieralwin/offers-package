@@ -30,7 +30,8 @@ When the user pastes a raw offer submission (or uploads a screenshot of the form
     1. `data/offers.js`
     2. `data/offers-hk-en.js`
     3. `data/offers-hk-cn.js`
-    4. Both sheets of `merchant-id-register.xlsx` (`Generated Merchant IDs` and `Pre-existing Merchant IDs`)
+    4. `Pre-existing Merchant IDs` sheet of `merchant-id-register.xlsx`
+    5. `images.txt` (extract `offer_merc_image_<merchantId>` so commented-out/hidden offers are still avoided)
 * **`anchorId`**:
   * Singapore: `sg-img-<merchantId>`
   * Hong Kong: `hk-img-<merchantId>`
@@ -83,27 +84,17 @@ Append the new offer object cleanly right before the closing bracket `]` of `dat
 ```
 
 ### Step 5: Append to `merchant-id-register.xlsx`
-Append a new row to the **`Generated Merchant IDs`** sheet with all 17 columns in exact order:
+Append a new row to the **`Generated Merchant IDs`** sheet with all 7 columns in exact order:
 
 | Column # | Column Name | Format / Value |
 | :--- | :--- | :--- |
-| 1 | `Merchant ID` | 6-digit string |
-| 2 | `ID Assignment` | `'Random (Non-overlapping)'` |
-| 3 | `Offer Number` | integer |
+| 1 | `Merchant Name` | Exact brand name |
+| 2 | `Requested By` | Requester name |
+| 3 | `Category` | e.g. `'Travel'` |
 | 4 | `Country` | `'Singapore'` or `'Hong Kong'` |
-| 5 | `Merchant Name` | Exact brand name |
-| 6 | `Offer Name` | Headline copy |
-| 7 | `Category` | e.g. `'Travel'` |
-| 8 | `Category Sub` | e.g. `'Tours & Experiences'` |
-| 9 | `Valid From` | `'YYYY-MM-DD'` |
-| 10 | `Valid To` | `'YYYY-MM-DD'` |
-| 11 | `Validity` | `'DD-Mon-YY To DD-Mon-YY'` |
-| 12 | `Requested By` | Requester name |
-| 13 | `Offer Banner Image` | `'offer_merc_image_<merchantId>.jpg'` |
-| 14 | `Anchor ID` | `'sg-img-<merchantId>'` or `'hk-img-<merchantId>'` |
-| 15 | `Direct URL` | Full deep link URL |
-| 16 | `Added Date` | Today's date (`'YYYY-MM-DD'`) |
-| 17 | `Notes` | Specific market & campaign notes |
+| 5 | `Offer Validity - From Date` | Excel `date` formatted as `'DD-MMM-YYYY'` |
+| 6 | `Offer Validity - End Date` | Excel `date` formatted as `'DD-MMM-YYYY'` |
+| 7 | `Status` | Dynamic formula `=IF(F<row>="","Live",IF(F<row><TODAY(),"Expired",IF(E<row>>TODAY(),"Upcoming",IF(F<row>-TODAY()<=30,"Ending Soon","Live"))))` (or `'Hidden'` if commented out) |
 
 > **IMPORTANT POWERSHELL RULE:**
 > Always write a temporary Python script file in `scratch/*.py` to update Excel. **Never** pass currency strings like `S$5` or `S$60` inside `python -c "..."` on Windows PowerShell, because PowerShell evaluates `$5` or `$60` as empty variables and strips them.
@@ -122,7 +113,7 @@ node --check data/offers.js; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 Confirm:
 1. JavaScript syntax is valid.
 2. `offerNumber`, `merchantId`, and `anchorId` are unique.
-3. Row is added to `merchant-id-register.xlsx` with intact `S$` currency symbols.
+3. Row is added to `merchant-id-register.xlsx` with all 7 columns (`Merchant Name` through `Status` formula).
 4. Line is added to `images.txt`.
 
 ---
@@ -132,7 +123,7 @@ Confirm:
 When the user asks to edit an offer:
 1. Locate the offer by `offerNumber`, `merchantId`, or `merchantName`.
 2. If Hong Kong: update both `data/offers-hk-en.js` and `data/offers-hk-cn.js`.
-3. Update the corresponding row in `merchant-id-register.xlsx` (e.g. `Offer Name`).
+3. Update the corresponding row in `merchant-id-register.xlsx` (e.g., validity dates, category, or set `Status` to `'Hidden'` when commenting out an offer).
 4. Run `node --check` to verify syntax.
 
 ---
