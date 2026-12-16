@@ -23411,5 +23411,34 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms “JUMBO Group”, “JUMBO Festive eShop”, “JUMBO Seafood’, “JUMBO Premium”, “Chui Huay Lim” & “Xing Yue Xuan Chef Kang's Private Kitchen\" refers to JUMBO Group of Restaurants Pte. Ltd."
       ],
       "anchorId": "sg-img-369923"
+    },
+    {
+      "offerNumber": 603,
+      "merchantId": "985910",
+      "merchantName": "LeNu",
+      "validity": "17-Dec-26 To 31-Mar-27",
+      "validFrom": "2026-12-17",
+      "validTo": "2027-03-31",
+      "offerType": "Dining",
+      "offerSubType": "Chinese",
+      "offerTagName": "NULL",
+      "offerName": "Mexican Style Minced Beef Dry Noodle at S$13.50 (U.P. S$14.50)",
+      "location": "Singapore",
+      "name": "Clarissa Mok",
+      "offerImage": "offer_merc_image_985910.jpg",
+      "offerDescriptions": [
+        "Mexican Style Minced Beef Dry Noodle at S$13.50 (U.P. S$14.50)"
+      ],
+      "offerTermsAndConditions": [
+        "Promotion is valid daily for dine-in only at all LeNu restaurants from 17 December 2026 to 31 March 2027, both dates inclusive.",
+        "Payment must be made with a Citi Credit Card or Citibank Debit Card to enjoy the promotion.",
+        "Not valid in conjunction with other discounts, promotions, vouchers, or membership privileges.",
+        "Prices are subject to service charge (dine-in) and prevailing GST.",
+        "Citibank's and LeNu’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+        "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with LeNu.",
+        "Citibank and LeNu reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion.",
+        "\"Citibank\" refers to Citibank Singapore Limited. The term \"LeNu” refer to Paradise Group Holdings Pte Ltd."
+      ],
+      "anchorId": "sg-img-985910"
     }
   ]
