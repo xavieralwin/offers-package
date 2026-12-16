@@ -23244,7 +23244,7 @@ window.OFFERS_DATA =
       "name": "Vincent Lim",
       "offerImage": "offer_merc_image_504651.jpg",
       "offerDescriptions": [
-        "JUMBO Seafood Take Home Festive Bundle – Complimentary Prosperity Salmon Yusheng (worth up to S$98)* with every festive bundle ordered.",
+        "Take Home Festive Bundle – Complimentary Prosperity Salmon Yusheng (worth up to S$98)* with every festive bundle ordered.",
         "* For orders in-store",
         "Terms & Condition Apply"
       ],
@@ -23281,7 +23281,7 @@ window.OFFERS_DATA =
       "name": "Vincent Lim",
       "offerImage": "offer_merc_image_209723.jpg",
       "offerDescriptions": [
-        "Premium Festive Fortune Pen Cai – S$398 (U.P S$428)**",
+        "Premium Fortune Pen Cai – S$398 (U.P S$428)**",
         "** For orders in-store",
         "Terms & Condition Apply"
       ],
@@ -23475,4 +23475,4 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-236888"
     }
-]
+  ]
