@@ -23440,5 +23440,39 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The term \"LeNu” refer to Paradise Group Holdings Pte Ltd."
       ],
       "anchorId": "sg-img-985910"
+    },
+    {
+      "offerNumber": 604,
+      "merchantId": "236888",
+      "merchantName": "Trip.com",
+      "validity": "01-Jan-27 To 30-Jun-27",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-06-30",
+      "offerType": "Travel",
+      "offerSubType": "Tours & Experiences",
+      "offerTagName": "NULL",
+      "offerName": "15% OFF (capped S$30) on Johor Bahru hotels",
+      "location": "Singapore",
+      "name": "Cheryl Tham",
+      "offerImage": "offer_merc_image_236888.jpg",
+      "offerDescriptions": [
+        "15% OFF (capped S$30) on Johor Bahru hotels"
+      ],
+      "offerTermsAndConditions": [
+        "Promotion period is 1 Jan 2027 to 30 Jun 2027.",
+        "Payment must be charged using Citi Credit / Debit Card.",
+        "To be eligible for the Promotion, a Citi who keys in his/her Singapore-issued Citi Credit / Debit Card details who sees the discount reflected at payment summary and charges to the corresponding Citi Credit / Debit Card at checkout, will enjoy the discount off his/her booking(s) in eligible destinations only.",
+        "Promotion platform: Trip.com.com app (English Singapore version).",
+        "Prices are correct at time of publication and are subject to availability and change. Please refer to actual prices, terms and conditions displayed on the final booking page.",
+        "Redemptions (upon a successful booking) are based on first-come, first-served basis, valid for limited checkouts only.",
+        "Users must sign up for a Trip.com account to be able to use the promo code.",
+        "Valid for 1-time usage per account during the promo period. Not exchangeable for cash.",
+        "The qualifying and participating cardholders are bound by the terms and conditions of Trip.com and Citibank Singapore. All bookings through the Promotion landing page must be made in accordance with Trip.com’s terms of use. Trip.com does not guarantee uninterrupted services of the Promotion landing page.",
+        "Citibank's and Trip.com’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+        "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with Trip.com.",
+        "Citibank and Trip.com reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time. In addition and without prejudice to the foregoing, Trip.com reserves the rights to amend their fares, and terms and conditions relating to their sale of flights/packages without prior notice.",
+        "\"Citibank\" refers to Citibank Singapore Limited, and “Trip.com” refers to Trip.com Travel Singapore Pte Ltd."
+      ],
+      "anchorId": "sg-img-236888"
     }
-  ]
+]
