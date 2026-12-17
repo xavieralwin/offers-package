@@ -21931,7 +21931,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-583374"
     },
-    /*{
+    {
       "offerNumber": 561,
       "merchantId": "839478",
       "merchantName": "Hoiana Resort & Golf",
@@ -21948,6 +21948,7 @@ window.OFFERS_DATA =
       "offerDescriptions": [
         "Enjoy more rewarding stays with an exclusive getaway privilege at Hoiana Resort & Golf, Vietnam, specially for Citi cardholders.",
         "BOOK 3 CONSECUTIVE NIGHTS, ENJOY 1 COMPLIMENTARY NIGHT!",
+        "Daily breakfast for 2 adults and up to 2 children under 6 years old throughout the entire stay, including the complimentary night.",
         "Make the most of your getaway at your choice of:",
         "🌊 New World Hoiana Beach Resort",
         "🏨 New World Hoiana Hotel",
@@ -21978,7 +21979,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and “Hoiana Resort & Golf” refers to HOI AN SOUTH DEVELOPMENT LTD."
       ],
       "anchorId": "sg-img-839478"
-    },*/
+    },
     {
       "offerNumber": 562,
       "merchantId": "433846",
