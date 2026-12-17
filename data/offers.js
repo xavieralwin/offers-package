@@ -21931,7 +21931,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-583374"
     },
-    /*{
+    {
       "offerNumber": 561,
       "merchantId": "839478",
       "merchantName": "Hoiana Resort & Golf",
@@ -21948,6 +21948,7 @@ window.OFFERS_DATA =
       "offerDescriptions": [
         "Enjoy more rewarding stays with an exclusive getaway privilege at Hoiana Resort & Golf, Vietnam, specially for Citi cardholders.",
         "BOOK 3 CONSECUTIVE NIGHTS, ENJOY 1 COMPLIMENTARY NIGHT!",
+        "Daily breakfast for 2 adults and up to 2 children under 6 years old throughout the entire stay, including the complimentary night.",
         "Make the most of your getaway at your choice of:",
         "🌊 New World Hoiana Beach Resort",
         "🏨 New World Hoiana Hotel",
@@ -21978,7 +21979,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and “Hoiana Resort & Golf” refers to HOI AN SOUTH DEVELOPMENT LTD."
       ],
       "anchorId": "sg-img-839478"
-    },*/
+    },
     {
       "offerNumber": 562,
       "merchantId": "433846",
@@ -23190,44 +23191,44 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-470798"
     },*/
-    /* {
-       "offerNumber": 597,
-       "merchantId": "175435",
-       "merchantName": "Chui Huay Lim Teochew Cuisine & Zui Yu Xuan Teochew Cuisine",
-       "validity": "11-Dec-26 To 18-Jan-27",
-       "validFrom": "2026-12-11",
-       "validTo": "2027-01-18",
-       "offerType": "Dining",
-       "offerSubType": "Chinese",
-       "offerTagName": "NULL",
-       "offerName": "Pre-order Early Bird Special . Enjoy special prices on Festive Feasting Bundle",
-       "location": "Singapore",
-       "name": "Vincent Lim",
-       "offerImage": "offer_merc_image_175435.jpg",
-       "offerDescriptions": [
-         "Zui Feasting Bundle A (good for 3-4 persons) – S$228 (U.P S$268) ^",
-         "Zui Feasting Bundle B (good for 8-10 persons) - S$688 (U.P S$728)^",
-         "Teochew Happiness 4-Starters Platter - S$68 (U.P S$78)^",
-         "^ For orders in-store",
-         "Terms & Condition Apply"
-       ],
-       "offerTermsAndConditions": [
-         "Valid for orders from 11 Dec 2026 - 18 Jan 2027 (both dates inclusive).",
-         "For JUMBO Festive eShop valid from 11 Dec 2026 - 18 Jan 2027 (both dates inclusive). Online orders must be placed at least 3 days in advance.",
-         "Promotion is valid for JUMBO Rewards members and Citi Cardmembers.",
-         "Promotion is valid at JUMBO Festive eShop, JUMBO Seafood, JUMBO Premium, Chui Huay Lim Teochew Cuisine, Zui Yu Xuan Teochew Cuisine and Xing Yue Xuan Chef Kang's Private Kitchen",
-         "Valid for self-pick-ups at select outlets from 22 Jan - 21 Feb 2027 only, while stocks last.",
-         "For non-JUMBO Rewards members, payment must be made with a valid Citi Credit Card or Citibank Debit Card to enjoy the offer.",
-         "Not valid in conjunction with other discounts, promotions and vouchers.",
-         "Redemption of JUMBO Dollars (J$) is not allowed.",
-         "Photos are for illustration purposes only.",
-         "The management reserves the right to change the terms and conditions without prior notice.",
-         "Citibank's and JUMBO Group’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
-         "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with JUMBO Group.",
-         "Citibank and JUMBO Group reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion.",
-         "\"Citibank\" refers to Citibank Singapore Limited. The terms “JUMBO Group”, “JUMBO Festive eShop”, “JUMBO Seafood’, “JUMBO Premium”, “Chui Huay Lim” & “Xing Yue Xuan Chef Kang's Private Kitchen\" refers to JUMBO Group of Restaurants Pte. Ltd."
-       ],
-       "anchorId": "sg-img-175435"
+    /*{
+      "offerNumber": 597,
+      "merchantId": "175435",
+      "merchantName": "Chui Huay Lim Teochew Cuisine & Zui Yu Xuan Teochew Cuisine",
+      "validity": "11-Dec-26 To 18-Jan-27",
+      "validFrom": "2026-12-11",
+      "validTo": "2027-01-18",
+      "offerType": "Dining",
+      "offerSubType": "Chinese",
+      "offerTagName": "NULL",
+      "offerName": "Pre-order Early Bird Special . Enjoy special prices on Festive Feasting Bundle",
+      "location": "Singapore",
+      "name": "Vincent Lim",
+      "offerImage": "offer_merc_image_175435.jpg",
+      "offerDescriptions": [
+        "Zui Feasting Bundle A (good for 3-4 persons) – S$228 (U.P S$268) ^",
+        "Zui Feasting Bundle B (good for 8-10 persons) - S$688 (U.P S$728)^",
+        "Teochew Happiness 4-Starters Platter - S$68 (U.P S$78)^",
+        "^ For orders in-store",
+        "Terms & Condition Apply"
+      ],
+      "offerTermsAndConditions": [
+        "Valid for orders from 11 Dec 2026 - 18 Jan 2027 (both dates inclusive).",
+        "For JUMBO Festive eShop valid from 11 Dec 2026 - 18 Jan 2027 (both dates inclusive). Online orders must be placed at least 3 days in advance.",
+        "Promotion is valid for JUMBO Rewards members and Citi Cardmembers.",
+        "Promotion is valid at JUMBO Festive eShop, JUMBO Seafood, JUMBO Premium, Chui Huay Lim Teochew Cuisine, Zui Yu Xuan Teochew Cuisine and Xing Yue Xuan Chef Kang's Private Kitchen",
+        "Valid for self-pick-ups at select outlets from 22 Jan - 21 Feb 2027 only, while stocks last.",
+        "For non-JUMBO Rewards members, payment must be made with a valid Citi Credit Card or Citibank Debit Card to enjoy the offer.",
+        "Not valid in conjunction with other discounts, promotions and vouchers.",
+        "Redemption of JUMBO Dollars (J$) is not allowed.",
+        "Photos are for illustration purposes only.",
+        "The management reserves the right to change the terms and conditions without prior notice.",
+        "Citibank's and JUMBO Group’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+        "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with JUMBO Group.",
+        "Citibank and JUMBO Group reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion.",
+        "\"Citibank\" refers to Citibank Singapore Limited. The terms “JUMBO Group”, “JUMBO Festive eShop”, “JUMBO Seafood’, “JUMBO Premium”, “Chui Huay Lim” & “Xing Yue Xuan Chef Kang's Private Kitchen\" refers to JUMBO Group of Restaurants Pte. Ltd."
+      ],
+      "anchorId": "sg-img-175435"
      },*/
     /*{
       "offerNumber": 598,
@@ -23266,7 +23267,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-504651"
     },*/
-    /*{
+    {
       "offerNumber": 599,
       "merchantId": "209723",
       "merchantName": "Xing Yue Xuan Chef Kang's Private Kitchen",
@@ -23276,7 +23277,7 @@ window.OFFERS_DATA =
       "offerType": "Dining",
       "offerSubType": "Chinese",
       "offerTagName": "NULL",
-      "offerName": "Pre-order Early Bird Special . Enjoy special prices on Festive Pen Cai",
+      "offerName": "Pre-order Early Bird Special . Enjoy special prices on Fortune Pen Cai",
       "location": "Singapore",
       "name": "Vincent Lim",
       "offerImage": "offer_merc_image_209723.jpg",
@@ -23302,7 +23303,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms “JUMBO Group”, “JUMBO Festive eShop”, “JUMBO Seafood’, “JUMBO Premium”, “Chui Huay Lim” & “Xing Yue Xuan Chef Kang's Private Kitchen\" refers to JUMBO Group of Restaurants Pte. Ltd."
       ],
       "anchorId": "sg-img-209723"
-    },*/
+    },
     /*{
       "offerNumber": 600,
       "merchantId": "325481",
