@@ -23150,7 +23150,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-973811"
     },
-    /*{
+    {
       "offerNumber": 596,
       "merchantId": "470798",
       "merchantName": "Shisen Hanten by Chen Kentaro",
@@ -23190,8 +23190,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms “Shisen Hanten” and \"OUE Restaurants” refer to Shisen Hanten Restaurant Pte. Ltd."
       ],
       "anchorId": "sg-img-470798"
-    },*/
-    /*{
+    },
+    {
       "offerNumber": 597,
       "merchantId": "175435",
       "merchantName": "Chui Huay Lim Teochew Cuisine & Zui Yu Xuan Teochew Cuisine",
@@ -23229,8 +23229,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms “JUMBO Group”, “JUMBO Festive eShop”, “JUMBO Seafood’, “JUMBO Premium”, “Chui Huay Lim” & “Xing Yue Xuan Chef Kang's Private Kitchen\" refers to JUMBO Group of Restaurants Pte. Ltd."
       ],
       "anchorId": "sg-img-175435"
-     },*/
-    /*{
+    },
+    {
       "offerNumber": 598,
       "merchantId": "504651",
       "merchantName": "JUMBO Premium and JUMBO Seafood outlets",
@@ -23266,7 +23266,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms “JUMBO Group”, “JUMBO Festive eShop”, “JUMBO Seafood’, “JUMBO Premium”, “Chui Huay Lim” & “Xing Yue Xuan Chef Kang's Private Kitchen\" refers to JUMBO Group of Restaurants Pte. Ltd."
       ],
       "anchorId": "sg-img-504651"
-    },*/
+    },
     {
       "offerNumber": 599,
       "merchantId": "209723",
@@ -23304,7 +23304,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-209723"
     },
-    /*{
+    {
       "offerNumber": 600,
       "merchantId": "325481",
       "merchantName": "JUMBO Festive eShop, JUMBO Premium, JUMBO Seafood, Chui Huay Lim Teochew Cuisine & Zui Yu Xuan Teochew Cuisine",
@@ -23341,8 +23341,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms “JUMBO Group”, “JUMBO Festive eShop”, “JUMBO Seafood’, “JUMBO Premium”, “Chui Huay Lim” & “Xing Yue Xuan Chef Kang's Private Kitchen\" refers to JUMBO Group of Restaurants Pte. Ltd."
       ],
       "anchorId": "sg-img-325481"
-    },*/
-    /*{
+    },
+    {
       "offerNumber": 601,
       "merchantId": "827549",
       "merchantName": "JUMBO Premium, JUMBO Seafood, Chui Huay Lim Teochew Cuisine & Zui Yu Xuan Teochew Cuisine",
@@ -23376,8 +23376,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms “JUMBO Group”, “JUMBO Festive eShop”, “JUMBO Seafood’, “JUMBO Premium”, “Chui Huay Lim” & “Xing Yue Xuan Chef Kang's Private Kitchen\" refers to JUMBO Group of Restaurants Pte. Ltd."
       ],
       "anchorId": "sg-img-827549"
-    },*/
-    /*{
+    },
+    {
       "offerNumber": 602,
       "merchantId": "369923",
       "merchantName": "Xing Yue Xuan Chef Kang's Private Kitchen",
@@ -23412,7 +23412,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms “JUMBO Group”, “JUMBO Festive eShop”, “JUMBO Seafood’, “JUMBO Premium”, “Chui Huay Lim” & “Xing Yue Xuan Chef Kang's Private Kitchen\" refers to JUMBO Group of Restaurants Pte. Ltd."
       ],
       "anchorId": "sg-img-369923"
-    },*/
+    },
     {
       "offerNumber": 603,
       "merchantId": "985910",
