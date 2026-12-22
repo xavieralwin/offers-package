@@ -23460,19 +23460,21 @@ window.OFFERS_DATA =
         "15% OFF (capped S$30) on Johor Bahru hotels"
       ],
       "offerTermsAndConditions": [
-        "Promotion period is 1 Jan 2027 to 30 Jun 2027.",
+        "Promotion period is 1 Jan 2027 to 30 Jun 2027. Promo codes will be released every Monday at 12:00PM Singapore time during the Promotion Period.",
         "Payment must be charged using Citi Credit / Debit Card.",
         "To be eligible for the Promotion, a Citi who keys in his/her Singapore-issued Citi Credit / Debit Card details who sees the discount reflected at payment summary and charges to the corresponding Citi Credit / Debit Card at checkout, will enjoy the discount off his/her booking(s) in eligible destinations only.",
         "Promotion platform: Trip.com.com app (English Singapore version).",
         "Prices are correct at time of publication and are subject to availability and change. Please refer to actual prices, terms and conditions displayed on the final booking page.",
         "Redemptions (upon a successful booking) are based on first-come, first-served basis, valid for limited checkouts only.",
         "Users must sign up for a Trip.com account to be able to use the promo code.",
-        "Valid for 1-time usage per account during the promo period. Not exchangeable for cash.",
+        "Promo code is not exchangeable for cash.",
+        "The hotel offer applies to all participating Johor Bahru hotels on Trip.com, excluding room types that are provided by partners and Pay-at-Hotel orders. Please note that promo codes can only be applied to eligible hotels. To check if the promo code is applicable, enter promo code on the checkout page before final payment to verify. Discount only apply to room price, excluding taxes and service charges.",
+        "Promotion cannot be used in conjunction with any other promo codes or third-party cashback app.",
+        "In the event of a booking cancellation or modification, the promo code will be reinstated and made available for public redemption. Users must reapply the code to new bookings, subject to availability and validity.",
         "The qualifying and participating cardholders are bound by the terms and conditions of Trip.com and Citibank Singapore. All bookings through the Promotion landing page must be made in accordance with Trip.com’s terms of use. Trip.com does not guarantee uninterrupted services of the Promotion landing page.",
         "Citibank's and Trip.com’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
-        "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with Trip.com.",
-        "Citibank and Trip.com reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time. In addition and without prejudice to the foregoing, Trip.com reserves the rights to amend their fares, and terms and conditions relating to their sale of flights/packages without prior notice.",
-        "\"Citibank\" refers to Citibank Singapore Limited, and “Trip.com” refers to Trip.com Travel Singapore Pte Ltd."
+        "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the products and/or services shall be resolved directly with Trip.com.",
+        "Citibank and Trip.com reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion at any time. In addition and without prejudice to the foregoing, Trip.com reserves the rights to amend their fares, and terms and conditions relating to their sale of flights/packages without prior notice."
       ],
       "anchorId": "sg-img-236888"
     },
@@ -23988,8 +23990,8 @@ window.OFFERS_DATA =
       "validFrom": "2026-12-21",
       "validTo": "2027-01-31",
       "offerType": "Travel",
-      "offerSubType": "Airlines, Online",
-      "offerTagName": "NULL",
+      "offerSubType": "Airlines",
+      "offerTagName": "Online",
       "offerName": "10% off airfare | Promo code: ZJXCITIFEST",
       "location": "Singapore",
       "name": "Chia, Marilou",
@@ -24031,8 +24033,8 @@ window.OFFERS_DATA =
       "validFrom": "2027-01-01",
       "validTo": "2027-12-31",
       "offerType": "Travel",
-      "offerSubType": "Airlines, Online",
-      "offerTagName": "NULL",
+      "offerSubType": "Airlines",
+      "offerTagName": "Online",
       "offerName": "5% off airfare | Promo code: ZSTARLUXCITI27",
       "location": "Singapore",
       "name": "Chia, Marilou",
@@ -24073,8 +24075,8 @@ window.OFFERS_DATA =
       "validFrom": "2027-01-01",
       "validTo": "2027-12-31",
       "offerType": "Travel",
-      "offerSubType": "Airlines, Online",
-      "offerTagName": "NULL",
+      "offerSubType": "Airlines",
+      "offerTagName": "Online",
       "offerName": "Up to 7% off flights",
       "location": "Singapore",
       "name": "Chia, Marilou",
@@ -24187,5 +24189,38 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms “Chen’s” refer to Chenxpress Pte Ltd."
       ],
       "anchorId": "sg-img-794160"
+    },
+    {
+      "offerNumber": 618,
+      "merchantId": "439023",
+      "merchantName": "Delifrance",
+      "validity": "07-Jan-27 To 28-Feb-27",
+      "validFrom": "2027-01-07",
+      "validTo": "2027-02-28",
+      "offerType": "Dining",
+      "offerSubType": "Western",
+      "offerTagName": "NULL",
+      "offerName": "Chinese New Year Cookie Promotion (7 Jan – 28 Feb 27) - Enjoy 8% off Pineapple Rolls and Ondeh Ondeh Milky Meltaways.",
+      "location": "Singapore",
+      "name": "Dylan Xie",
+      "offerImage": "offer_merc_image_439023.jpg",
+      "offerDescriptions": [
+        "Chinese New Year Cookie Promotion (7 Jan – 28 Feb 27):",
+        "Enjoy 8% off Pineapple Rolls and Ondeh Ondeh Milky Meltaways."
+      ],
+      "offerTermsAndConditions": [
+        "Promotion is valid from 7 January to 28 February 2027, both dates inclusive.",
+        "Payment must be made with a valid Citibank Credit or Debit Card to enjoy the promotion.",
+        "Promotion is valid for in-store purchases only at Délifrance Café outlets in Singapore, excluding Délifrance Express Corners.",
+        "Promotion is available while stocks last.",
+        "The 8% card discount can be combined with eligible Early Bird and bulk order offers.",
+        "All prices are stated in Singapore Dollars and are subject to prevailing GST.",
+        "Images are for illustration purposes only.",
+        "Citibank's and Delifrance’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+        "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with Delifrance.",
+        "Citibank and Delifrance reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion.",
+        "\"Citibank\" refers to Citibank Singapore Limited. \"Delifrance” refers to Delifrance Singapore Pte Ltd."
+      ],
+      "anchorId": "sg-img-439023"
     }
-]
+  ]
