@@ -4346,7 +4346,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354447"
     },
-    {
+    /*{
       "offerNumber": 114,
       "merchantId": "173010",
       "merchantName": "Eden Restaurant",
@@ -4381,7 +4381,7 @@ window.OFFERS_DATA =
         "The term “Poulose” refers to Poulose Associate Pte Ltd"
       ],
       "anchorId": "sg-img-354904"
-    },
+    },*/
     {
       "offerNumber": 115,
       "merchantId": "61359",
@@ -9437,7 +9437,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-341435"
     },
-    {
+    /*{
       "offerNumber": 244,
       "merchantId": "8259",
       "merchantName": "Jack's Place",
@@ -9491,7 +9491,7 @@ window.OFFERS_DATA =
           ]
         }
       ]
-    },
+    },*/
     {
       "offerNumber": 245,
       "merchantId": "11611",
@@ -9627,7 +9627,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-353474"
     },
-    {
+    /*{
       "offerNumber": 249,
       "merchantId": "173009",
       "merchantName": "P.S.O. Beach Club",
@@ -9663,7 +9663,7 @@ window.OFFERS_DATA =
         "The term “Poulose” refers to Poulose Associate Pte Ltd"
       ],
       "anchorId": "sg-img-354903"
-    },
+    },*/
     {
       "offerNumber": 250,
       "merchantId": "165936",
@@ -23442,7 +23442,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-985910"
     },
-    {
+    /*{
       "offerNumber": 604,
       "merchantId": "236888",
       "merchantName": "Trip.com",
@@ -23947,7 +23947,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-528804"
     },
-    /*{
+    {
       "offerNumber": 613,
       "merchantId": "333870",
       "merchantName": "Dian Xiao Er",
@@ -24067,7 +24067,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-912099"
     },
-    {
+    /*{
       "offerNumber": 615,
       "merchantId": "385275",
       "merchantName": "EVA Air",
@@ -24222,5 +24222,5 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. \"Delifrance” refers to Delifrance Singapore Pte Ltd."
       ],
       "anchorId": "sg-img-439023"
-    }
+    }*/
   ]
