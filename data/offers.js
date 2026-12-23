@@ -18323,43 +18323,43 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-663197"
     },
-    /* {
-       "offerNumber": 466,
-       "merchantId": "890229",
-       "merchantName": "Tim Ho Wan",
-       "validity": "01-Dec-26 To 31-May-27",
-       "validFrom": "2026-12-01",
-       "validTo": "2027-05-31",
-       "offerType": "Dining",
-       "offerSubType": "Chinese",
-       "offerTagName": "NULL",
-       "offerName": "Receive a S$5 return voucher with any spend, redeemable on the next visit with a min. spend of S$60",
-       "location": "Singapore",
-       "name": "Vincent Lim",
-       "offerImage": "offer_merc_image_890229.jpg",
-       "offerDescriptions": [
-         "Offer Details:",
-         "Receive a S$5 return voucher with any spend, redeemable on the next visit with a min. spend of S$60",
-         "Terms and Conditions apply."
-       ],
-       "offerTermsAndConditions": [
-         "The Promotion period is from 1 Dec 2026 to 31 May 2027 (both dates inclusive).",
-         "Payment must be made with a Citi Credit Card or Citibank Debit Card to enjoy the promotion.",
-         "Under the Promotion, a Citi Cardmember will receive a S$5 Tim Ho Wan return voucher (“Voucher”) with any spend at any Tim Ho Wan Restaurants, in a single receipt, charged to a Citi Card.",
-         "Voucher is valid for use with a minimum spend of S$60 on total bill charged to a Citi Card on the return visit. Minimum spend requirement and discount given exclude service charge and GST.",
-         "Promotion is valid at all Tim Ho Wan outlets in Singapore. Visit https://www.timhowan.com/our-stores/#location-singapore for full outlet details.",
-         "Voucher is valid for both dine-in and takeaway orders.",
-         "Voucher is not valid with other discounts, promotions, vouchers or membership privileges.",
-         "Voucher may only be used on next visit. Original Voucher must be presented when ordering. Duplicates or photocopies are not valid.",
-         "Redemption of voucher is not valid on blackout dates including, but not limited to, Public Holidays, Public Holidays in-lieu, eve of CNY, 15 days of CNY, Mother’s Day and Father’s Day. For more information, please contact the restaurant.",
-         "Limited to one redemption per table per bill. Splitting of bills is not allowed.",
-         "Citibank's and Tim Ho Wan’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
-         "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with Tim Ho Wan.",
-         "Citibank and Tim Ho Wan reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion.",
-         "\"Citibank\" refers to Citibank Singapore Limited. The term \"Tim Ho Wan” refers to Dim Sum Pte. Ltd."
-       ],
-       "anchorId": "sg-img-890229"
-     },*/
+    {
+      "offerNumber": 466,
+      "merchantId": "890229",
+      "merchantName": "Tim Ho Wan",
+      "validity": "01-Dec-26 To 31-May-27",
+      "validFrom": "2026-12-01",
+      "validTo": "2027-05-31",
+      "offerType": "Dining",
+      "offerSubType": "Chinese",
+      "offerTagName": "NULL",
+      "offerName": "Receive a S$5 return voucher with any spend, redeemable on the next visit with a min. spend of S$60",
+      "location": "Singapore",
+      "name": "Vincent Lim",
+      "offerImage": "offer_merc_image_890229.jpg",
+      "offerDescriptions": [
+        "Offer Details:",
+        "Receive a S$5 return voucher with any spend, redeemable on the next visit with a min. spend of S$60",
+        "Terms and Conditions apply."
+      ],
+      "offerTermsAndConditions": [
+        "The Promotion period is from 1 Dec 2026 to 31 May 2027 (both dates inclusive).",
+        "Payment must be made with a Citi Credit Card or Citibank Debit Card to enjoy the promotion.",
+        "Under the Promotion, a Citi Cardmember will receive a S$5 Tim Ho Wan return voucher (“Voucher”) with any spend at any Tim Ho Wan Restaurants, in a single receipt, charged to a Citi Card.",
+        "Voucher is valid for use with a minimum spend of S$60 on total bill charged to a Citi Card on the return visit. Minimum spend requirement and discount given exclude service charge and GST.",
+        "Promotion is valid at all Tim Ho Wan outlets in Singapore. Visit https://www.timhowan.com/our-stores/#location-singapore for full outlet details.",
+        "Voucher is valid for both dine-in and takeaway orders.",
+        "Voucher is not valid with other discounts, promotions, vouchers or membership privileges.",
+        "Voucher may only be used on next visit. Original Voucher must be presented when ordering. Duplicates or photocopies are not valid.",
+        "Redemption of voucher is not valid on blackout dates including, but not limited to, Public Holidays, Public Holidays in-lieu, eve of CNY, 15 days of CNY, Mother’s Day and Father’s Day. For more information, please contact the restaurant.",
+        "Limited to one redemption per table per bill. Splitting of bills is not allowed.",
+        "Citibank's and Tim Ho Wan’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+        "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with Tim Ho Wan.",
+        "Citibank and Tim Ho Wan reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion.",
+        "\"Citibank\" refers to Citibank Singapore Limited. The term \"Tim Ho Wan” refers to Dim Sum Pte. Ltd."
+      ],
+      "anchorId": "sg-img-890229"
+    },
     {
       "offerNumber": 467,
       "merchantId": "917577",
@@ -23948,40 +23948,40 @@ window.OFFERS_DATA =
       "anchorId": "sg-img-528804"
     },
     /*{
-       "offerNumber": 613,
-       "merchantId": "333870",
-       "merchantName": "Dian Xiao Er",
-       "validity": "01-Jan-27 To 31-Dec-27",
-       "validFrom": "2027-01-01",
-       "validTo": "2027-12-31",
-       "offerType": "Dining",
-       "offerSubType": "Chinese",
-       "offerTagName": "NULL",
-       "offerName": "Receive a 1-for-1 Soup of the Day Return Voucher* (worth S$8) with a min. S$90 spend",
-       "location": "Singapore",
-       "name": "Vincent Lim",
-       "offerImage": "offer_merc_image_333870.jpg",
-       "offerDescriptions": [
-         "Receive a 1-for-1 Soup of the Day Return Voucher* (worth S$8) with a min. S$90 spend in a single receipt. (To redeem* on next visit)",
-         "Terms & Condition Apply"
-       ],
-       "offerTermsAndConditions": [
-         "Promotion Period is from 1 January 2027 to 31 December 2027, unless otherwise stated.",
-         "Payment must be made with a Citi Credit Card or Citibank Debit Card to enjoy the promotion.",
-         "Valid for both dine-in and takeaway.",
-         "Customers who spend a minimum of $90 in a single receipt, before GST and service charge, will receive one (1) 1-for-1 Soup of the Day Return Voucher",
-         "Each return voucher entitles the customer to enjoy one (1) complimentary Soup of the Day with the purchase of one (1) Soup of the Day.",
-         "Valid for one (1) redemption per bill per table. Splitting of bills is strictly not allowed.",
-         "The promotion is not valid from eve of and the first 15 days of the Chinese New Year, eves of and on Public Holidays, and special occasions (eg. Mother’s Day & Father’s Day).",
-         "The promotion is available on a first come, first served basis. While stocks last. Limited redemptions apply.",
-         "The promotion can be combined with Dian Xiao Er’s in-house promotions only. It cannot be combined with any other promotions, discounts, vouchers, rebates, membership privileges, set menus, unless explicitly stated otherwise.",
-         "Citibank's and Dian Xiao Er’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
-         "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with Dian Xiao Er.",
-         "Citibank and Dian Xiao Er reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion.",
-         "\"Citibank\" refers to Citibank Singapore Limited. \"Dian Xiao Er\" refers to Dian Xiao Er Group Pte Ltd."
-       ],
-       "anchorId": "sg-img-333870"
-     }*/,
+      "offerNumber": 613,
+      "merchantId": "333870",
+      "merchantName": "Dian Xiao Er",
+      "validity": "01-Jan-27 To 31-Dec-27",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-12-31",
+      "offerType": "Dining",
+      "offerSubType": "Chinese",
+      "offerTagName": "NULL",
+      "offerName": "Receive a 1-for-1 Soup of the Day Return Voucher* (worth S$8) with a min. S$90 spend",
+      "location": "Singapore",
+      "name": "Vincent Lim",
+      "offerImage": "offer_merc_image_333870.jpg",
+      "offerDescriptions": [
+        "Receive a 1-for-1 Soup of the Day Return Voucher* (worth S$8) with a min. S$90 spend in a single receipt. (To redeem* on next visit)",
+        "Terms & Condition Apply"
+      ],
+      "offerTermsAndConditions": [
+        "Promotion Period is from 1 January 2027 to 31 December 2027, unless otherwise stated.",
+        "Payment must be made with a Citi Credit Card or Citibank Debit Card to enjoy the promotion.",
+        "Valid for both dine-in and takeaway.",
+        "Customers who spend a minimum of $90 in a single receipt, before GST and service charge, will receive one (1) 1-for-1 Soup of the Day Return Voucher",
+        "Each return voucher entitles the customer to enjoy one (1) complimentary Soup of the Day with the purchase of one (1) Soup of the Day.",
+        "Valid for one (1) redemption per bill per table. Splitting of bills is strictly not allowed.",
+        "The promotion is not valid from eve of and the first 15 days of the Chinese New Year, eves of and on Public Holidays, and special occasions (eg. Mother’s Day & Father’s Day).",
+        "The promotion is available on a first come, first served basis. While stocks last. Limited redemptions apply.",
+        "The promotion can be combined with Dian Xiao Er’s in-house promotions only. It cannot be combined with any other promotions, discounts, vouchers, rebates, membership privileges, set menus, unless explicitly stated otherwise.",
+        "Citibank's and Dian Xiao Er’s decision on all matters relating to the Promotion will be determined at its reasonable discretion and is final and binding on all participants.",
+        "Citibank shall not be responsible for the quality, merchantability or the fitness for any purpose or any other aspect of the products and/or services provided by third parties and Citibank shall not at any time be responsible or held liable for any loss, injury, damage or harm suffered by or in connection with the products and/or services provided by third parties. All disputes about quality or performance of the product and/or services shall be resolved directly with Dian Xiao Er.",
+        "Citibank and Dian Xiao Er reserve the right, at their reasonable discretion, to vary, add to or delete the Promotion terms and/or terminate the Promotion.",
+        "\"Citibank\" refers to Citibank Singapore Limited. \"Dian Xiao Er\" refers to Dian Xiao Er Group Pte Ltd."
+      ],
+      "anchorId": "sg-img-333870"
+    },*/
     {
       "offerNumber": 613,
       "merchantId": "500242",
