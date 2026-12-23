@@ -22492,7 +22492,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-366012"
     },
-    {
+    /*{
       "offerNumber": 577,
       "merchantId": "559019",
       "merchantName": "Burma Social @ Siglap",
@@ -22525,7 +22525,7 @@ window.OFFERS_DATA =
         "The term “Poulose” refers to Poulose Associate Pte Ltd"
       ],
       "anchorId": "sg-img-559019"
-    },
+    },*/
     {
       "offerNumber": 578,
       "merchantId": "927818",
