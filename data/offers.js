@@ -22492,7 +22492,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-366012"
     },
-    /*{
+    {
       "offerNumber": 577,
       "merchantId": "559019",
       "merchantName": "Burma Social @ Tras Street",
@@ -22525,7 +22525,7 @@ window.OFFERS_DATA =
         "The term “Poulose” refers to Poulose Associate Pte Ltd"
       ],
       "anchorId": "sg-img-559019"
-    },*/
+    },
     {
       "offerNumber": 578,
       "merchantId": "927818",
@@ -23442,7 +23442,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-985910"
     },
-    /*{
+    {
       "offerNumber": 604,
       "merchantId": "236888",
       "merchantName": "Trip.com",
@@ -23946,8 +23946,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and \"Grab\" refers to GrabCar Pte Ltd."
       ],
       "anchorId": "sg-img-528804"
-    },*/
-    /*{
+    },
+    {
       "offerNumber": 613,
       "merchantId": "333870",
       "merchantName": "Dian Xiao Er",
@@ -23981,8 +23981,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. \"Dian Xiao Er\" refers to Dian Xiao Er Group Pte Ltd."
       ],
       "anchorId": "sg-img-333870"
-    },*/
-    /*{
+    },
+    {
       "offerNumber": 613,
       "merchantId": "500242",
       "merchantName": "STARLUX Airlines",
@@ -24067,7 +24067,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-912099"
     },
-    /*{
+    {
       "offerNumber": 615,
       "merchantId": "385275",
       "merchantName": "EVA Air",
@@ -24122,7 +24122,7 @@ window.OFFERS_DATA =
         "All other general rules apply."
       ],
       "anchorId": "sg-img-385275"
-    },*/
+    },
     {
       "offerNumber": 616,
       "merchantId": "257434",
@@ -24190,7 +24190,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-794160"
     },
-    /*{
+    {
       "offerNumber": 618,
       "merchantId": "439023",
       "merchantName": "Delifrance",
@@ -24222,5 +24222,5 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. \"Delifrance” refers to Delifrance Singapore Pte Ltd."
       ],
       "anchorId": "sg-img-439023"
-    }*/
+    }
   ]
