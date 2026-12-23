@@ -4346,7 +4346,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354447"
     },
-    /*{
+    {
       "offerNumber": 114,
       "merchantId": "173010",
       "merchantName": "Eden Restaurant",
@@ -4381,7 +4381,7 @@ window.OFFERS_DATA =
         "The term “Poulose” refers to Poulose Associate Pte Ltd"
       ],
       "anchorId": "sg-img-354904"
-    },*/
+    },
     {
       "offerNumber": 115,
       "merchantId": "61359",
@@ -9437,7 +9437,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-341435"
     },
-    /*{
+    {
       "offerNumber": 244,
       "merchantId": "8259",
       "merchantName": "Jack's Place",
@@ -9491,7 +9491,7 @@ window.OFFERS_DATA =
           ]
         }
       ]
-    },*/
+    },
     {
       "offerNumber": 245,
       "merchantId": "11611",
@@ -9627,7 +9627,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-353474"
     },
-    /*{
+    {
       "offerNumber": 249,
       "merchantId": "173009",
       "merchantName": "P.S.O. Beach Club",
@@ -9663,7 +9663,7 @@ window.OFFERS_DATA =
         "The term “Poulose” refers to Poulose Associate Pte Ltd"
       ],
       "anchorId": "sg-img-354903"
-    },*/
+    },
     {
       "offerNumber": 250,
       "merchantId": "165936",
@@ -22495,7 +22495,7 @@ window.OFFERS_DATA =
     /*{
       "offerNumber": 577,
       "merchantId": "559019",
-      "merchantName": "Burma Social @ Siglap",
+      "merchantName": "Burma Social @ Tras Street",
       "validity": "01-Jan-27 To 31-Mar-27",
       "validFrom": "2027-01-01",
       "validTo": "2027-03-31",
@@ -23946,8 +23946,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and \"Grab\" refers to GrabCar Pte Ltd."
       ],
       "anchorId": "sg-img-528804"
-    },
-    {
+    },*/
+    /*{
       "offerNumber": 613,
       "merchantId": "333870",
       "merchantName": "Dian Xiao Er",
@@ -23982,7 +23982,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-333870"
     },*/
-    {
+    /*{
       "offerNumber": 613,
       "merchantId": "500242",
       "merchantName": "STARLUX Airlines",
@@ -24122,7 +24122,7 @@ window.OFFERS_DATA =
         "All other general rules apply."
       ],
       "anchorId": "sg-img-385275"
-    },
+    },*/
     {
       "offerNumber": 616,
       "merchantId": "257434",
@@ -24190,7 +24190,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-794160"
     },
-    {
+    /*{
       "offerNumber": 618,
       "merchantId": "439023",
       "merchantName": "Delifrance",
