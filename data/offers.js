@@ -23478,7 +23478,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-236888"
     },
-    {
+    /*{
       "offerNumber": 605,
       "merchantId": "666834",
       "merchantName": "Grab SG > JB",
@@ -23547,7 +23547,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and \"Grab\" refers to GrabCar Pte Ltd."
       ],
       "anchorId": "sg-img-666834"
-    },
+    },*/
     {
       "offerNumber": 606,
       "merchantId": "624285",
@@ -23586,7 +23586,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-624285"
     },
-    {
+    /*{
       "offerNumber": 607,
       "merchantId": "781764",
       "merchantName": "Grab Cambodia",
@@ -23946,8 +23946,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and \"Grab\" refers to GrabCar Pte Ltd."
       ],
       "anchorId": "sg-img-528804"
-    },
-    {
+    },*/
+    /*{
       "offerNumber": 613,
       "merchantId": "333870",
       "merchantName": "Dian Xiao Er",
@@ -23981,7 +23981,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. \"Dian Xiao Er\" refers to Dian Xiao Er Group Pte Ltd."
       ],
       "anchorId": "sg-img-333870"
-    },
+    },*/
     {
       "offerNumber": 613,
       "merchantId": "500242",
