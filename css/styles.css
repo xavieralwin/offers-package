@@ -1754,7 +1754,6 @@ html[lang="zh-HK"] .offer-modal__section-title {
 
 .offer-modal__description-heading {
   margin: 12px 0 4px;
-  color: var(--color-primary);
   font-size: var(--fs-16);
   font-weight: var(--fw-700);
 }
