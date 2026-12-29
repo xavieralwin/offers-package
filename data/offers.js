@@ -23879,7 +23879,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-528804"
     },*/
-    /*{
+    {
       "offerNumber": 613,
       "merchantId": "333870",
       "merchantName": "Dian Xiao Er",
@@ -23913,7 +23913,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. \"Dian Xiao Er\" refers to Dian Xiao Er Group Pte Ltd."
       ],
       "anchorId": "sg-img-333870"
-    },*/
+    },
     {
       "offerNumber": 613,
       "merchantId": "500242",
