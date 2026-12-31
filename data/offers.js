@@ -987,7 +987,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354823"
     },
-    /*{
+    {
       "offerNumber": 30,
       "merchantId": "124762",
       "merchantName": "Beauty in The Pot",
@@ -1033,7 +1033,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms \"Paradise Group” and “Paradise Group of restaurants” refer to Paradise Group Holdings Pte Ltd."
       ],
       "anchorId": "sg-img-354132"
-    },*/
+    },
     {
       "offerNumber": 31,
       "merchantId": "30531",
@@ -1531,7 +1531,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354039"
     },
-    /*{
+    {
       "offerNumber": 43,
       "merchantId": "172690",
       "merchantName": "LE Congee & Noodle House",
@@ -1578,8 +1578,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms \"Paradise Group” and “Paradise Group of restaurants” refer to Paradise Group Holdings Pte Ltd."
       ],
       "anchorId": "sg-img-354137"
-    },*/
-    /*{
+    },
+    {
       "offerNumber": 44,
       "merchantId": "153265",
       "merchantName": "Le Shrimp Ramen",
@@ -1626,7 +1626,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms \"Paradise Group” and “Paradise Group of restaurants” refer to Paradise Group Holdings Pte Ltd."
       ],
       "anchorId": "sg-img-354138"
-    },*/
+    },
     {
       "offerNumber": 45,
       "merchantId": "172529",
@@ -1682,7 +1682,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354140"
     },
-    /*{
+    {
       "offerNumber": 46,
       "merchantId": "124772",
       "merchantName": "LeNu",
@@ -1729,7 +1729,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms \"Paradise Group” and “Paradise Group of restaurants” refer to Paradise Group Holdings Pte Ltd."
       ],
       "anchorId": "sg-img-354139"
-    },*/
+    },
     {
       "offerNumber": 47,
       "merchantId": "173053",
@@ -10285,7 +10285,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-353213"
     },
-    /*{
+    {
       "offerNumber": 266,
       "merchantId": "20395",
       "merchantName": "Bonia",
@@ -10300,9 +10300,7 @@ window.OFFERS_DATA =
       "name": "Clarissa Mok",
       "offerImage": "offer_merc_image_353654.jpg",
       "offerDescriptions": [
-        "Yearlong Promotion:",
         "20% off regular-priced items",
-        "Valid till 31 Dec 2026"
       ],
       "offerTermsAndConditions": [
         "Promotion period is from 1 January 2027 to 31 December 2027 (both days inclusive), unless otherwise.",
@@ -10318,7 +10316,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and “Bonia” refers to Active World Pte Ltd."
       ],
       "anchorId": "sg-img-353654"
-    },*/
+    },
     {
       "offerNumber": 267,
       "merchantId": "39115",
@@ -12141,7 +12139,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354909"
     },
-    /*{
+    {
       "offerNumber": 315,
       "merchantId": "165085",
       "merchantName": "Geneco",
@@ -12179,7 +12177,7 @@ window.OFFERS_DATA =
         "These terms and conditions shall be governed by and construed in accordance with the laws of the Republic of Singapore."
       ],
       "anchorId": "sg-img-352664"
-    },*/
+    },
     {
       "offerNumber": 316,
       "merchantId": "171465",
