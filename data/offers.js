@@ -10323,13 +10323,13 @@ window.OFFERS_DATA =
       "offerType": "Shopping",
       "offerSubType": "Fashion Beauty & Accessories",
       "offerTagName": "In-Store",
-      "offerName": "20% off all regular-priced items",
+      "offerName": "20% off regular-priced items",
       "location": "Singapore",
       "name": "Clarissa Mok",
       "offerImage": "offer_merc_image_353654.jpg",
       "offerDescriptions": [
         "Yearlong Promotion:",
-        "20% off all regular-priced items",
+        "20% off regular-priced items",
         "Valid till 31 Dec 2026"
       ],
       "offerTermsAndConditions": [
