@@ -987,7 +987,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354823"
     },
-    {
+    /*{
       "offerNumber": 30,
       "merchantId": "124762",
       "merchantName": "Beauty in The Pot",
@@ -1033,7 +1033,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms \"Paradise Group” and “Paradise Group of restaurants” refer to Paradise Group Holdings Pte Ltd."
       ],
       "anchorId": "sg-img-354132"
-    },
+    },*/
     {
       "offerNumber": 31,
       "merchantId": "30531",
@@ -1531,7 +1531,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354039"
     },
-    {
+    /*{
       "offerNumber": 43,
       "merchantId": "172690",
       "merchantName": "LE Congee & Noodle House",
@@ -1578,8 +1578,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms \"Paradise Group” and “Paradise Group of restaurants” refer to Paradise Group Holdings Pte Ltd."
       ],
       "anchorId": "sg-img-354137"
-    },
-    {
+    },*/
+    /*{
       "offerNumber": 44,
       "merchantId": "153265",
       "merchantName": "Le Shrimp Ramen",
@@ -1626,7 +1626,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms \"Paradise Group” and “Paradise Group of restaurants” refer to Paradise Group Holdings Pte Ltd."
       ],
       "anchorId": "sg-img-354138"
-    },
+    },*/
     {
       "offerNumber": 45,
       "merchantId": "172529",
@@ -1682,7 +1682,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354140"
     },
-    {
+    /*{
       "offerNumber": 46,
       "merchantId": "124772",
       "merchantName": "LeNu",
@@ -1729,7 +1729,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited. The terms \"Paradise Group” and “Paradise Group of restaurants” refer to Paradise Group Holdings Pte Ltd."
       ],
       "anchorId": "sg-img-354139"
-    },
+    },*/
     {
       "offerNumber": 47,
       "merchantId": "173053",
@@ -10285,7 +10285,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-353213"
     },
-    {
+    /*{
       "offerNumber": 266,
       "merchantId": "20395",
       "merchantName": "Bonia",
@@ -10318,7 +10318,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and “Bonia” refers to Active World Pte Ltd."
       ],
       "anchorId": "sg-img-353654"
-    },
+    },*/
     {
       "offerNumber": 267,
       "merchantId": "39115",
@@ -12141,7 +12141,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354909"
     },
-    {
+    /*{
       "offerNumber": 315,
       "merchantId": "165085",
       "merchantName": "Geneco",
@@ -12179,7 +12179,7 @@ window.OFFERS_DATA =
         "These terms and conditions shall be governed by and construed in accordance with the laws of the Republic of Singapore."
       ],
       "anchorId": "sg-img-352664"
-    },
+    },*/
     {
       "offerNumber": 316,
       "merchantId": "171465",
@@ -13282,7 +13282,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354902"
     },
-    {
+    /*{
       "offerNumber": 346,
       "merchantId": "172300",
       "merchantName": "Lazada Electronics Sale",
@@ -13328,7 +13328,7 @@ window.OFFERS_DATA =
         "“Citibank” refers to Citibank Singapore Limited “Mastercard” refers to “Mastercard Asia/Pacific Pte Ltd” and \"Lazada\" refers to Lazada Singapore Pte. Ltd."
       ],
       "anchorId": "sg-img-352792"
-    },
+    },*/
     {
       "offerNumber": 347,
       "merchantId": "169515",
@@ -15191,7 +15191,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-353736"
     },
-    {
+    /*{
       "offerNumber": 386,
       "merchantId": "37407",
       "merchantName": "Expedia",
@@ -15224,7 +15224,7 @@ window.OFFERS_DATA =
         "Citibank\" refers to Citibank Singapore Limited and \"Expedia\" refers to Expedia Inc."
       ],
       "anchorId": "sg-img-353940"
-    },
+    },*/
     {
       "offerNumber": 387,
       "merchantId": "37407",
@@ -15986,7 +15986,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354229"
     },
-    {
+    /*{
       "offerNumber": 402,
       "merchantId": "9903",
       "merchantName": "CTC Travel",
@@ -16015,8 +16015,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and \" CTC Travel\" refers to Commonwealth Travel Service Corporation Pte Ltd."
       ],
       "anchorId": "sg-img-353944"
-    },
-    {
+    },*/
+    /*{
       "offerNumber": 403,
       "merchantId": "9903",
       "merchantName": "CTC Travel",
@@ -16047,7 +16047,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and \" CTC Travel\" refers to Commonwealth Travel Service Corporation Pte Ltd."
       ],
       "anchorId": "sg-img-353945"
-    },
+    },*/
     {
       "offerNumber": 404,
       "merchantId": "9903",
@@ -16158,7 +16158,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354573"
     },
-    {
+    /*{
       "offerNumber": 407,
       "merchantId": "172151",
       "merchantName": "Druk Asia",
@@ -16195,7 +16195,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and “Druk Asia“ refers to Druk Asia Private Limited."
       ],
       "anchorId": "sg-img-353956"
-    },
+    },*/
     {
       "offerNumber": 408,
       "merchantId": "170434",
@@ -16284,7 +16284,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-353201"
     },
-    {
+    /*{
       "offerNumber": 411,
       "merchantId": "156947",
       "merchantName": "JTB",
@@ -16315,7 +16315,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and \"JTB\" refers to JTB Pte Ltd."
       ],
       "anchorId": "sg-img-354072"
-    },
+    },*/
     {
       "offerNumber": 412,
       "merchantId": "156947",
@@ -16388,7 +16388,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354620"
     },
-    {
+    /*{
       "offerNumber": 414,
       "merchantId": "78141",
       "merchantName": "Klook",
@@ -16440,8 +16440,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited “Mastercard” refers to “Mastercard Asia/Pacific Pte Ltd” and “Klook” refers to Klook Travel Technology Limited."
       ],
       "anchorId": "sg-img-353953"
-    },
-    {
+    },*/
+    /*{
       "offerNumber": 415,
       "merchantId": "171748",
       "merchantName": "L.G.E Travel",
@@ -16476,8 +16476,8 @@ window.OFFERS_DATA =
         "Travel Pte Ltd."
       ],
       "anchorId": "sg-img-353951"
-    },
-    {
+    },*/
+    /*{
       "offerNumber": 416,
       "merchantId": "171748",
       "merchantName": "L.G.E Travel",
@@ -16509,7 +16509,7 @@ window.OFFERS_DATA =
         "Travel Pte Ltd."
       ],
       "anchorId": "sg-img-353952"
-    },
+    },*/
     {
       "offerNumber": 417,
       "merchantId": "171748",
@@ -16595,7 +16595,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-354574"
     },
-    {
+    /*{
       "offerNumber": 420,
       "merchantId": "13365",
       "merchantName": "Nam Ho Travel",
@@ -16633,8 +16633,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and \"Nam Ho\" refers to Nam Ho Travel Service (Singapore) Pte Ltd."
       ],
       "anchorId": "sg-img-353946"
-    },
-    {
+    },*/
+    /*{
       "offerNumber": 421,
       "merchantId": "13365",
       "merchantName": "Nam Ho Travel",
@@ -16665,7 +16665,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and \"Nam Ho\" refers to Nam Ho Travel Service (Singapore) Pte Ltd."
       ],
       "anchorId": "sg-img-353947"
-    },
+    },*/
     {
       "offerNumber": 424,
       "merchantId": "171813",
@@ -17030,7 +17030,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-353476"
     },
-    {
+    /*{
       "offerNumber": 434,
       "merchantId": "110061",
       "merchantName": "Traveloka",
@@ -17075,8 +17075,8 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and \" Traveloka \" refers to Traveloka Services Pte. Ltd."
       ],
       "anchorId": "sg-img-354071"
-    },
-    {
+    },*/
+    /*{
       "offerNumber": 436,
       "merchantId": "148102",
       "merchantName": "Trip.com",
@@ -17122,7 +17122,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited, “Mastercard” refers to “Mastercard Asia/Pacific Pte Ltd” and “Trip.com” refers to Trip.com Travel Singapore Pte Ltd."
       ],
       "anchorId": "sg-img-353949"
-    },
+    },*/
     {
       "offerNumber": 438,
       "merchantId": "163017",
@@ -24114,7 +24114,7 @@ window.OFFERS_DATA =
       ],
       "anchorId": "sg-img-252997"
     },
-    {
+    /*{
       "offerNumber": 620,
       "merchantId": "670977",
       "merchantName": "Royal Brunei Airlines",
@@ -24122,8 +24122,8 @@ window.OFFERS_DATA =
       "validFrom": "2027-01-01",
       "validTo": "2027-03-31",
       "offerType": "Travel",
-      "offerSubType": "Airlines, Online",
-      "offerTagName": "NULL",
+      "offerSubType": "Airlines ",
+      "offerTagName": "Online",
       "offerName": "Up to S$200 off airfares",
       "location": "Singapore",
       "name": "Chia, Marilou",
@@ -24164,7 +24164,7 @@ window.OFFERS_DATA =
         "\"Citibank\" refers to Citibank Singapore Limited and “Royal Brunei Airlines” refers to Royal Brunei Airlines Sdn Bhd."
       ],
       "anchorId": "sg-img-670977"
-    },
+    },*/
     {
       "offerNumber": 621,
       "merchantId": "357106",
